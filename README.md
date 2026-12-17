@@ -48,6 +48,83 @@ without installing R.
 
 ---
 
+## What the code makes
+
+Each figure below is the output of one script. Click a figure for the full
+600 dpi version; [GUIDE.md](GUIDE.md) explains every element in it.
+
+### Fig. 1 - Temperature and chill accumulation in the field
+
+![Fig. 1: daily temperatures and cumulative chill for 2024-25 and 2025-26](docs/img/Fig1_temperature_and_chill_preview.png)
+
+Daily temperature range and mean at the field site through each winter, with
+cumulative chill under four chill models (Modified Weinberger, Yazzetti and
+Clark, Modified Richardson, and Warmund and Krumme) and the dates cuttings were collected,
+each labelled with its Modified Weinberger chill.
+
+* **Script:** `python/fig1_temperature_chill.py`
+* **Input:** `data/raw/chill_map_hourly_2024-26.xlsx` → `R/02_chill.R` →
+  `results/chill_hourly.csv`, `chill_daily.csv`, `collection_chill.csv`
+* **Output:** [`figures/Fig1_temperature_and_chill.png`](figures/Fig1_temperature_and_chill.png)
+
+### Fig. 2 - Weekly budbreak of the long canes
+
+![Fig. 2: weekly budbreak of potted long canes by genotype and chilling](docs/img/Fig2_longcane_weekly_budbreak_preview.png)
+
+Budbreak (%) over 70 days of forcing for each genotype, one line per chilling
+duration (0 to 840 h in coolers). Points are means of six plants; bars are ±1 SE.
+
+* **Script:** `python/fig2_longcane_progress.py`
+* **Input:** `data/raw/longcane_raw.csv` → `R/01_data.R` → `results/weekly_means.csv`
+* **Output:** [`figures/Fig2_longcane_weekly_budbreak.png`](figures/Fig2_longcane_weekly_budbreak.png)
+
+### Fig. 3 - Weekly budbreak of the field cuttings
+
+![Fig. 3: weekly budbreak of field cuttings in both winters](docs/img/Fig3_cuttings_weekly_budbreak_preview.png)
+
+The same view for the stem cuttings over 42 days of forcing: (A) 2024-25 and
+(B) 2025-26, one line per collection date (field chill in hours).
+
+* **Script:** `python/fig3_cutting_progress.py`
+* **Input:** `data/raw/cuttings_2024-25_raw.csv`, `cuttings_2025-26_raw.csv` →
+  `R/01_data.R` → `results/weekly_means.csv`
+* **Output:** [`figures/Fig3_cuttings_weekly_budbreak.png`](figures/Fig3_cuttings_weekly_budbreak.png)
+
+### Fig. 4 - AUPC response to chilling, with the chilling requirement
+
+![Fig. 4: AUPC by chilling level with Tukey letters and shaded chilling requirement](docs/img/Fig4_AUPC_by_chill_preview.png)
+
+Area under the budbreak progress curve (AUPC) at each chilling level, as
+estimated marginal means ±1 SE from the GLS model. Letters are Tukey groups
+within each genotype ('a' = highest). The blue band marks each genotype's
+chilling requirement: the first interval across which AUPC rose significantly.
+
+* **Script:** `python/fig4_aupc.py` (drawing code in `python/dose.py`)
+* **Input:** `R/03_models.R` → `results/emm_within_genotype.csv`,
+  `results/chilling_requirement.csv`
+* **Output:** [`figures/Fig4_AUPC_by_chill.png`](figures/Fig4_AUPC_by_chill.png)
+
+### Fig. 5 - Final budbreak response to chilling
+
+![Fig. 5: final budbreak by chilling level with Tukey letters](docs/img/Fig5_final_budbreak_by_chill_preview.png)
+
+Final budbreak (%) at each chilling level from the binomial (cuttings) and
+quasi-binomial (long canes) models, with Tukey letters. † marks cells where no
+bud, or every bud, broke in all replicates; these have no error bar and are
+compared by Fisher's exact test.
+
+* **Script:** `python/fig5_final_budbreak.py` (drawing code in `python/dose.py`)
+* **Input:** `R/03_models.R` → `results/emm_within_genotype.csv`
+* **Output:** [`figures/Fig5_final_budbreak_by_chill.png`](figures/Fig5_final_budbreak_by_chill.png)
+
+### Tables 1-4
+
+`R/04_tables.R` writes each table to `tables/` as CSV, and all four together
+in [`tables/tables.md`](tables/tables.md), which GitHub displays as formatted
+tables.
+
+---
+
 ## Requirements
 
 **R** (4.3 or later) with `nlme`, `emmeans`, `multcompView` and `readxl`.
@@ -140,6 +217,7 @@ data/raw/                      the four input files (see data/README.md)
 results/                       intermediate results (CSV)
 tables/                        Tables 1-4
 figures/                       Figs. 1-5 (PNG, 600 dpi)
+docs/img/                      smaller copies of the figures shown in this README
 docs/published_figures/        the figures as published, for verify.py
 tests/expected_tables/         the tables as published, for verify.py
 ```
@@ -167,5 +245,5 @@ University of Arkansas, Fayetteville.
 
 ## License
 
-Code: MIT (see `LICENSE`). Data in `data/raw/`: CC BY 4.0 — reuse with attribution
+Code: MIT (see `LICENSE`). Data in `data/raw/`: CC BY 4.0 - reuse with attribution
 to the citation above.

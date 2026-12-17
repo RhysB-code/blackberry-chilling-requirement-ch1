@@ -14,20 +14,20 @@ results/   --python/*.py---> figures/Fig1-5
 
 ---
 
-## Step 0 — set up (once)
+## Step 0 - set up (once)
 
 1. Install R (≥ 4.3) and Python (≥ 3.10).
 2. `pip install -r requirements.txt`
 3. Install the **Inter** font and clear the matplotlib font cache (see README).
    Inter is what makes the figures match the published ones exactly.
 
-## Step 1 — statistics and tables
+## Step 1 - statistics and tables
 
 ```bash
 Rscript run_all.R
 ```
 
-### `R/01_data.R` — from raw scores to responses
+### `R/01_data.R` - from raw scores to responses
 
 For every plant or cutting:
 
@@ -38,11 +38,11 @@ For every plant or cutting:
 * **Final budbreak** = percent at the last score; buds broken =
   `round(proportion × total buds)`, buds not broken = total − broken.
 
-Also writes `results/weekly_means.csv` — the mean and standard error
+Also writes `results/weekly_means.csv` - the mean and standard error
 (SD/√n) of percent budbreak at each score, for each genotype × chilling level.
 These are the points and bars of Figs. 2 and 3.
 
-### `R/02_chill.R` — chill accumulation
+### `R/02_chill.R` - chill accumulation
 
 * Reads the hourly temperatures and the four cumulative chill models from
   `data/raw/chill_map_hourly_2024-26.xlsx`.
@@ -55,7 +55,7 @@ These are the points and bars of Figs. 2 and 3.
 * Writes daily mean/min/max temperature (`chill_daily.csv`) and the hourly chill
   series (`chill_hourly.csv`) for **Fig. 1**.
 
-### `R/03_models.R` — the statistics
+### `R/03_models.R` - the statistics
 
 Run separately for each experiment.
 
@@ -99,13 +99,13 @@ saved, for reference only. Every comparison and the test used is in
 genotype × chilling interaction for final budbreak was not significant,
 P = 0.12), with Tukey letters for each factor → `table4_main_effects.csv`.
 
-### `R/04_tables.R` — Tables 1–4
+### `R/04_tables.R` - Tables 1–4
 
 Formats each cell as *mean letter* (AUPC to a whole number, final budbreak to one
-decimal, both rounded half up — R's default `round()` rounds 374.5 to 374, the
+decimal, both rounded half up - R's default `round()` rounds 374.5 to 374, the
 paper prints 375), adds † to separated cells, and writes `tables/`.
 
-## Step 2 — figures
+## Step 2 - figures
 
 ```bash
 python python/make_figures.py          # all five
@@ -118,7 +118,9 @@ colour-blind-safe palette, 600 dpi. Each figure script places its panels at the
 pixel positions of the published figure, so the output has the same size and
 layout.
 
-### Fig. 1 — temperature and chill (`fig1_temperature_chill.py`)
+### Fig. 1 - temperature and chill (`fig1_temperature_chill.py`)
+
+![Fig1_temperature_and_chill](figures/Fig1_temperature_and_chill.png)
 
 7.5 × 8 in. Two panels, (A) 2024–25 and (B) 2025–26, with a shared legend.
 
@@ -133,19 +135,27 @@ layout.
 The horizontal axis runs from the start of the first day to the end of the last,
 with ticks at the collection dates.
 
-### Fig. 2 — long-cane weekly budbreak (`fig2_longcane_progress.py`)
+### Fig. 2 - long-cane weekly budbreak (`fig2_longcane_progress.py`)
+
+![Fig2_longcane_weekly_budbreak](figures/Fig2_longcane_weekly_budbreak.png)
 
 9 × 5 in, 2 × 3 genotypes. One line per chilling duration (black, orange, sky blue,
 bluish green, blue, vermillion for 0 → 840 h), points = means of six plants, bars =
 ±1 SE (`weekly_means.csv`). The vertical axis stops at 50% (the largest mean is
 41.5%). Drawing code shared with Fig. 3 is in `progress.py`.
 
-### Fig. 3 — cutting weekly budbreak (`fig3_cutting_progress.py`)
+### Fig. 3 - cutting weekly budbreak (`fig3_cutting_progress.py`)
+
+![Fig3_cuttings_weekly_budbreak](figures/Fig3_cuttings_weekly_budbreak.png)
 
 7.5 × 8.4 in. (A) 2024–25 above (B) 2025–26, each 2 × 3 genotypes with its own
 legend; seven chilling levels (reddish purple added for the highest).
 
-### Figs. 4 and 5 — response to chilling (`fig4_aupc.py`, `fig5_final_budbreak.py`, `dose.py`)
+### Figs. 4 and 5 - response to chilling (`fig4_aupc.py`, `fig5_final_budbreak.py`, `dose.py`)
+
+![Fig4_AUPC_by_chill](figures/Fig4_AUPC_by_chill.png)
+
+![Fig5_final_budbreak_by_chill](figures/Fig5_final_budbreak_by_chill.png)
 
 11 × 6.5 in. Rows: (A) long canes, (B) cuttings 2024–25, (C) cuttings 2025–26;
 columns: genotypes.
@@ -163,7 +173,7 @@ columns: genotypes.
 * The vertical scale is common to all genotypes within a row; the published limits
   are set at the top of `fig4_aupc.py` and `fig5_final_budbreak.py`.
 
-## Step 3 — check against the published chapter
+## Step 3 - check against the published chapter
 
 ```bash
 python python/verify.py
@@ -172,7 +182,7 @@ python python/verify.py
 * Compares every cell of `tables/` with the published tables in
   `tests/expected_tables/` and lists any cell that differs.
 * Compares each figure with the published figure in `docs/published_figures/`
-  (mean absolute grey-level difference; below 8 is a visual match — the remaining
+  (mean absolute grey-level difference; below 8 is a visual match - the remaining
   difference is anti-aliasing and the phase of the dashed lines) and writes overlays
   to `figures/compare/`: ink only in the published figure shows cyan, ink only in
   the new figure shows red, ink in both shows grey or black.

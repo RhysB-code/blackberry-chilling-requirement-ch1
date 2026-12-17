@@ -12,7 +12,7 @@ Genotype codes: `A-2491T`, `Natchez`, `Navaho`, `Ouachita`, `Ponca`
 
 ---
 
-## `longcane_raw.csv` — long-cane (potted whole-plant) experiment
+## `longcane_raw.csv` - long-cane (potted whole-plant) experiment
 
 216 rows: 6 genotypes × 6 chilling durations × 6 plants. One row per plant.
 
@@ -29,7 +29,7 @@ Genotype codes: `A-2491T`, `Natchez`, `Navaho`, `Ouachita`, `Ponca`
 Unchilled plants went to the greenhouse on 25 Nov 2024; the other groups left the
 coolers weekly on 2, 9, 16, 23 and 30 Dec 2024. Greenhouse 18.3-25.6 °C.
 
-## `cuttings_2024-25_raw.csv` and `cuttings_2025-26_raw.csv` — field-cutting experiments
+## `cuttings_2024-25_raw.csv` and `cuttings_2025-26_raw.csv` - field-cutting experiments
 
 252 rows each: 6 genotypes × 7 collection dates × 6 cuttings. One row per
 six-node dormant stem cutting.
@@ -55,7 +55,7 @@ six-node dormant stem cutting.
 
 MW = Modified Weinberger chill at 0800 HR on the collection date (see below).
 
-## `chill_map_hourly_2024-26.xlsx` — field temperatures and chill models
+## `chill_map_hourly_2024-26.xlsx` - field temperatures and chill models
 
 Hourly air temperature at the UADA Fruit Research Station, Clarksville, AR
 (Observant C3+ telemetry module), 10 Nov to 1 Mar (2024-25) and 10 Nov to
