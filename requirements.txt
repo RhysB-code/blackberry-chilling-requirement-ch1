@@ -1,0 +1,5 @@
+# Python packages for the figures and the verification script
+matplotlib>=3.9
+pandas>=2.0
+numpy>=1.26
+pillow>=10.0
