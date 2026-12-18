@@ -1,4 +1,4 @@
-"experiment","aupc_model","aupc_GxC_p","aupc_lrt_chill_variance_p","aupc_lrt_genotype_variance_p","final_model","pearson_dispersion","final_GxC_p","final_GxC_test","separated_cells"
-"Long-cane","GLS, varComb(varIdent ~1|Chill, varIdent ~1|Geno), REML",2.5043892458606e-09,1.48941006923652e-16,3.37084446646301e-05,"quasi-binomial GLM",2.06222429910142,0.000270958710602147,"F test (quasi)",0
-"Field cuttings 2024-25","GLS, varComb(varIdent ~1|Chill, varIdent ~1|Geno), REML",1.87072175185681e-19,7.07890664511266e-19,1.29116068949126e-09,"binomial GLM; Fisher exact for separated cells",1.15352781328761,1.74478752966166e-22,"likelihood ratio",6
-"Field cuttings 2025-26","GLS, varComb(varIdent ~1|Chill, varIdent ~1|Geno), REML",5.10945187459158e-05,1.32309290831176e-36,4.22148337012438e-05,"binomial GLM; Fisher exact for separated cells",1.27043433645603,0.121944806616032,"likelihood ratio",5
+"experiment","aupc_model","aupc_GxC_p","aupc_lrt_chill_variance_p","final_model","pearson_dispersion","final_GxC_p","final_GxC_test","separated_cells"
+"Long-cane","GLS, varIdent(~1|Chill), REML",4.05437511615984e-07,1.48941006923652e-16,"quasi-binomial GLM",2.06222429910142,0.000270958710602147,"F test (quasi)",0
+"Field cuttings 2024-25","GLS, varIdent(~1|Chill), REML",9.12904259210261e-16,7.07890664511266e-19,"binomial GLM; Fisher exact for separated cells",1.15352781328761,1.74478752966166e-22,"likelihood ratio",6
+"Field cuttings 2025-26","GLS, varIdent(~1|Chill), REML",2.08837089109898e-06,1.32309290831176e-36,"binomial GLM; Fisher exact for separated cells",1.27043433645603,0.121944806616032,"likelihood ratio",5

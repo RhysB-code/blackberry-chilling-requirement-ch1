@@ -1,0 +1,205 @@
+"experiment","response","genotype","level_h","vs_h","estimate","p_value_model","test","p_used"
+"Long-cane","AUPC","A-2491T",168,0,54.8333333333348,0.89817175951408,"Dunnett (vs 0 h), mvt-adjusted",0.89817175951408
+"Long-cane","AUPC","A-2491T",336,0,169.166666666668,0.0541273998770205,"Dunnett (vs 0 h), mvt-adjusted",0.0541273998770205
+"Long-cane","AUPC","A-2491T",504,0,578.666666666668,4.15339679868953e-05,"Dunnett (vs 0 h), mvt-adjusted",4.15339679868953e-05
+"Long-cane","AUPC","A-2491T",672,0,712.250000000002,1.1138652444842e-08,"Dunnett (vs 0 h), mvt-adjusted",1.1138652444842e-08
+"Long-cane","AUPC","A-2491T",840,0,1460.08333333333,2.37143638059933e-13,"Dunnett (vs 0 h), mvt-adjusted",2.37143638059933e-13
+"Long-cane","AUPC","Natchez",168,0,-19.8333333333326,0.99879105361642,"Dunnett (vs 0 h), mvt-adjusted",0.99879105361642
+"Long-cane","AUPC","Natchez",336,0,165.666666666668,0.0617003312919711,"Dunnett (vs 0 h), mvt-adjusted",0.0617003312919711
+"Long-cane","AUPC","Natchez",504,0,490,0.000469265001245334,"Dunnett (vs 0 h), mvt-adjusted",0.000469265001245334
+"Long-cane","AUPC","Natchez",672,0,606.083333333335,8.81237102290378e-07,"Dunnett (vs 0 h), mvt-adjusted",8.81237102290378e-07
+"Long-cane","AUPC","Natchez",840,0,1159.66666666667,2.35156316641394e-09,"Dunnett (vs 0 h), mvt-adjusted",2.35156316641394e-09
+"Long-cane","AUPC","Navaho",168,0,54.2500000000009,0.902034560460725,"Dunnett (vs 0 h), mvt-adjusted",0.902034560460725
+"Long-cane","AUPC","Navaho",336,0,36.750000000001,0.980238043608884,"Dunnett (vs 0 h), mvt-adjusted",0.980238043608884
+"Long-cane","AUPC","Navaho",504,0,41.4166666666674,0.99720869748928,"Dunnett (vs 0 h), mvt-adjusted",0.99720869748928
+"Long-cane","AUPC","Navaho",672,0,195.416666666668,0.225979477787145,"Dunnett (vs 0 h), mvt-adjusted",0.225979477787145
+"Long-cane","AUPC","Navaho",840,0,205.916666666668,0.528731396182093,"Dunnett (vs 0 h), mvt-adjusted",0.528731396182093
+"Long-cane","AUPC","Ouachita",168,0,-53.6666666666668,0.90587170693458,"Dunnett (vs 0 h), mvt-adjusted",0.90587170693458
+"Long-cane","AUPC","Ouachita",336,0,222.833333333333,0.00549079405105113,"Dunnett (vs 0 h), mvt-adjusted",0.00549079405105113
+"Long-cane","AUPC","Ouachita",504,0,303.916666666667,0.0483654177148481,"Dunnett (vs 0 h), mvt-adjusted",0.0483654177148481
+"Long-cane","AUPC","Ouachita",672,0,541.333333333334,9.66952445868863e-06,"Dunnett (vs 0 h), mvt-adjusted",9.66952445868863e-06
+"Long-cane","AUPC","Ouachita",840,0,798.583333333333,9.99464056716803e-06,"Dunnett (vs 0 h), mvt-adjusted",9.99464056716803e-06
+"Long-cane","AUPC","Ponca",168,0,11.0833333333335,0.999929023198597,"Dunnett (vs 0 h), mvt-adjusted",0.999929023198597
+"Long-cane","AUPC","Ponca",336,0,55.4166666666671,0.897478932702269,"Dunnett (vs 0 h), mvt-adjusted",0.897478932702269
+"Long-cane","AUPC","Ponca",504,0,406.000000000001,0.00433206539907893,"Dunnett (vs 0 h), mvt-adjusted",0.00433206539907893
+"Long-cane","AUPC","Ponca",672,0,481.833333333334,8.63057648710086e-05,"Dunnett (vs 0 h), mvt-adjusted",8.63057648710086e-05
+"Long-cane","AUPC","Ponca",840,0,831.833333333332,5.00954297344425e-06,"Dunnett (vs 0 h), mvt-adjusted",5.00954297344425e-06
+"Long-cane","AUPC","Von",168,0,99.1666666666668,0.458849036478228,"Dunnett (vs 0 h), mvt-adjusted",0.458849036478228
+"Long-cane","AUPC","Von",336,0,112.583333333334,0.339001081706906,"Dunnett (vs 0 h), mvt-adjusted",0.339001081706906
+"Long-cane","AUPC","Von",504,0,326.666666666667,0.0293619147912253,"Dunnett (vs 0 h), mvt-adjusted",0.0293619147912253
+"Long-cane","AUPC","Von",672,0,354.083333333335,0.00431714123018889,"Dunnett (vs 0 h), mvt-adjusted",0.00431714123018889
+"Long-cane","AUPC","Von",840,0,716.333333333332,7.04373746742704e-05,"Dunnett (vs 0 h), mvt-adjusted",7.04373746742704e-05
+"Long-cane","FINAL","A-2491T",168,0,0.228614840764854,0.776266573614219,"Dunnett (vs 0 h), mvt-adjusted",0.776266573614219
+"Long-cane","FINAL","A-2491T",336,0,0.481176929843861,0.114066244931383,"Dunnett (vs 0 h), mvt-adjusted",0.114066244931383
+"Long-cane","FINAL","A-2491T",504,0,0.819187901455309,0.000721283887411772,"Dunnett (vs 0 h), mvt-adjusted",0.000721283887411772
+"Long-cane","FINAL","A-2491T",672,0,0.95608964683597,4.64096179324525e-05,"Dunnett (vs 0 h), mvt-adjusted",4.64096179324525e-05
+"Long-cane","FINAL","A-2491T",840,0,1.45035199742011,6.05171468492927e-12,"Dunnett (vs 0 h), mvt-adjusted",6.05171468492927e-12
+"Long-cane","FINAL","Natchez",168,0,-0.200948860253489,0.937315284835565,"Dunnett (vs 0 h), mvt-adjusted",0.937315284835565
+"Long-cane","FINAL","Natchez",336,0,0.553720473082632,0.156463549229815,"Dunnett (vs 0 h), mvt-adjusted",0.156463549229815
+"Long-cane","FINAL","Natchez",504,0,1.08339031752646,0.00026243080637578,"Dunnett (vs 0 h), mvt-adjusted",0.00026243080637578
+"Long-cane","FINAL","Natchez",672,0,1.29936537936205,1.24664556588883e-06,"Dunnett (vs 0 h), mvt-adjusted",1.24664556588883e-06
+"Long-cane","FINAL","Natchez",840,0,1.56403330418732,1.49377299418774e-09,"Dunnett (vs 0 h), mvt-adjusted",1.49377299418774e-09
+"Long-cane","FINAL","Navaho",168,0,0.00153115938036627,0.999999999993229,"Dunnett (vs 0 h), mvt-adjusted",0.999999999993229
+"Long-cane","FINAL","Navaho",336,0,0.00309574949941993,0.99999999975996,"Dunnett (vs 0 h), mvt-adjusted",0.99999999975996
+"Long-cane","FINAL","Navaho",504,0,-0.0644173897756652,0.999231643352407,"Dunnett (vs 0 h), mvt-adjusted",0.999231643352407
+"Long-cane","FINAL","Navaho",672,0,0.254748607005168,0.72393897889671,"Dunnett (vs 0 h), mvt-adjusted",0.72393897889671
+"Long-cane","FINAL","Navaho",840,0,0.0815090876278242,0.997307275980228,"Dunnett (vs 0 h), mvt-adjusted",0.997307275980228
+"Long-cane","FINAL","Ouachita",168,0,0.0293802616518637,0.999969715067471,"Dunnett (vs 0 h), mvt-adjusted",0.999969715067471
+"Long-cane","FINAL","Ouachita",336,0,0.307116951283757,0.47322776159002,"Dunnett (vs 0 h), mvt-adjusted",0.47322776159002
+"Long-cane","FINAL","Ouachita",504,0,0.266285746582567,0.632415175613742,"Dunnett (vs 0 h), mvt-adjusted",0.632415175613742
+"Long-cane","FINAL","Ouachita",672,0,0.57813157233632,0.0275311353294353,"Dunnett (vs 0 h), mvt-adjusted",0.0275311353294353
+"Long-cane","FINAL","Ouachita",840,0,0.779402354694722,0.00101843558210513,"Dunnett (vs 0 h), mvt-adjusted",0.00101843558210513
+"Long-cane","FINAL","Ponca",168,0,-0.0857436819613079,0.998790173186214,"Dunnett (vs 0 h), mvt-adjusted",0.998790173186214
+"Long-cane","FINAL","Ponca",336,0,0.118411511026483,0.992071903008779,"Dunnett (vs 0 h), mvt-adjusted",0.992071903008779
+"Long-cane","FINAL","Ponca",504,0,0.878859392040839,0.00588646955556993,"Dunnett (vs 0 h), mvt-adjusted",0.00588646955556993
+"Long-cane","FINAL","Ponca",672,0,1.04850749410272,0.000398510160029453,"Dunnett (vs 0 h), mvt-adjusted",0.000398510160029453
+"Long-cane","FINAL","Ponca",840,0,1.32958833357437,1.91896118428847e-06,"Dunnett (vs 0 h), mvt-adjusted",1.91896118428847e-06
+"Long-cane","FINAL","Von",168,0,1.00441696140589,0.00831290124090356,"Dunnett (vs 0 h), mvt-adjusted",0.00831290124090356
+"Long-cane","FINAL","Von",336,0,1.06528767649311,0.00423758304931032,"Dunnett (vs 0 h), mvt-adjusted",0.00423758304931032
+"Long-cane","FINAL","Von",504,0,1.34605089158846,5.88022444568681e-05,"Dunnett (vs 0 h), mvt-adjusted",5.88022444568681e-05
+"Long-cane","FINAL","Von",672,0,1.58529559578204,5.64720513462902e-07,"Dunnett (vs 0 h), mvt-adjusted",5.64720513462902e-07
+"Long-cane","FINAL","Von",840,0,1.79304397958995,1.06394507648488e-08,"Dunnett (vs 0 h), mvt-adjusted",1.06394507648488e-08
+"Field cuttings 2024-25","AUPC","A-2491T",66,0,19.2499999999994,0.999997808753811,"Dunnett (vs 0 h), mvt-adjusted",0.999997808753811
+"Field cuttings 2024-25","AUPC","A-2491T",191,0,606.083333333333,0.000378211611699597,"Dunnett (vs 0 h), mvt-adjusted",0.000378211611699597
+"Field cuttings 2024-25","AUPC","A-2491T",295,0,870.91666666667,2.62290626094064e-05,"Dunnett (vs 0 h), mvt-adjusted",2.62290626094064e-05
+"Field cuttings 2024-25","AUPC","A-2491T",414,0,1338.16666666667,0.00186819221362533,"Dunnett (vs 0 h), mvt-adjusted",0.00186819221362533
+"Field cuttings 2024-25","AUPC","A-2491T",529,0,2269.75,2.61085475461442e-09,"Dunnett (vs 0 h), mvt-adjusted",2.61085475461442e-09
+"Field cuttings 2024-25","AUPC","A-2491T",668,0,2987.25,0,"Dunnett (vs 0 h), mvt-adjusted",0
+"Field cuttings 2024-25","AUPC","Natchez",66,0,48.9999999999984,0.999479620488493,"Dunnett (vs 0 h), mvt-adjusted",0.999479620488493
+"Field cuttings 2024-25","AUPC","Natchez",191,0,398.999999999999,0.0546829582754169,"Dunnett (vs 0 h), mvt-adjusted",0.0546829582754169
+"Field cuttings 2024-25","AUPC","Natchez",295,0,564.083333333333,0.00894088117880898,"Dunnett (vs 0 h), mvt-adjusted",0.00894088117880898
+"Field cuttings 2024-25","AUPC","Natchez",414,0,1882.41666666667,2.12988942024372e-05,"Dunnett (vs 0 h), mvt-adjusted",2.12988942024372e-05
+"Field cuttings 2024-25","AUPC","Natchez",529,0,2414.41666666667,6.82886636127478e-10,"Dunnett (vs 0 h), mvt-adjusted",6.82886636127478e-10
+"Field cuttings 2024-25","AUPC","Natchez",668,0,2216.66666666667,2.02016181560793e-12,"Dunnett (vs 0 h), mvt-adjusted",2.02016181560793e-12
+"Field cuttings 2024-25","AUPC","Navaho",66,0,57.7499999999997,0.998667768107041,"Dunnett (vs 0 h), mvt-adjusted",0.998667768107041
+"Field cuttings 2024-25","AUPC","Navaho",191,0,29.75,0.999968398199553,"Dunnett (vs 0 h), mvt-adjusted",0.999968398199553
+"Field cuttings 2024-25","AUPC","Navaho",295,0,217.583333333334,0.707364193115679,"Dunnett (vs 0 h), mvt-adjusted",0.707364193115679
+"Field cuttings 2024-25","AUPC","Navaho",414,0,2.27373675443232e-13,1,"Dunnett (vs 0 h), mvt-adjusted",1
+"Field cuttings 2024-25","AUPC","Navaho",529,0,1688.75,2.36656042484906e-06,"Dunnett (vs 0 h), mvt-adjusted",2.36656042484906e-06
+"Field cuttings 2024-25","AUPC","Navaho",668,0,2722.41666666667,2.22044604925031e-16,"Dunnett (vs 0 h), mvt-adjusted",2.22044604925031e-16
+"Field cuttings 2024-25","AUPC","Ouachita",66,0,636.416666666666,0.000228558076117769,"Dunnett (vs 0 h), mvt-adjusted",0.000228558076117769
+"Field cuttings 2024-25","AUPC","Ouachita",191,0,122.5,0.932910030158387,"Dunnett (vs 0 h), mvt-adjusted",0.932910030158387
+"Field cuttings 2024-25","AUPC","Ouachita",295,0,354.083333333334,0.203728617007394,"Dunnett (vs 0 h), mvt-adjusted",0.203728617007394
+"Field cuttings 2024-25","AUPC","Ouachita",414,0,94.5000000000023,0.999889010994554,"Dunnett (vs 0 h), mvt-adjusted",0.999889010994554
+"Field cuttings 2024-25","AUPC","Ouachita",529,0,2483.25,1.89145366036314e-11,"Dunnett (vs 0 h), mvt-adjusted",1.89145366036314e-11
+"Field cuttings 2024-25","AUPC","Ouachita",668,0,2749.25,1.11022302462516e-16,"Dunnett (vs 0 h), mvt-adjusted",1.11022302462516e-16
+"Field cuttings 2024-25","AUPC","Ponca",66,0,-12.8333333333334,0.999999805049179,"Dunnett (vs 0 h), mvt-adjusted",0.999999805049179
+"Field cuttings 2024-25","AUPC","Ponca",191,0,200.083333333333,0.610296160087081,"Dunnett (vs 0 h), mvt-adjusted",0.610296160087081
+"Field cuttings 2024-25","AUPC","Ponca",295,0,608.416666666669,0.00410763300313932,"Dunnett (vs 0 h), mvt-adjusted",0.00410763300313932
+"Field cuttings 2024-25","AUPC","Ponca",414,0,26.250000000002,0.999999906867539,"Dunnett (vs 0 h), mvt-adjusted",0.999999906867539
+"Field cuttings 2024-25","AUPC","Ponca",529,0,650.416666666669,0.104170872873924,"Dunnett (vs 0 h), mvt-adjusted",0.104170872873924
+"Field cuttings 2024-25","AUPC","Ponca",668,0,1051.75,8.52908054500556e-05,"Dunnett (vs 0 h), mvt-adjusted",8.52908054500556e-05
+"Field cuttings 2024-25","AUPC","Von",66,0,69.4166666666659,0.996321718283911,"Dunnett (vs 0 h), mvt-adjusted",0.996321718283911
+"Field cuttings 2024-25","AUPC","Von",191,0,5.6843418860808e-13,1,"Dunnett (vs 0 h), mvt-adjusted",1
+"Field cuttings 2024-25","AUPC","Von",295,0,294.000000000001,0.390463562786639,"Dunnett (vs 0 h), mvt-adjusted",0.390463562786639
+"Field cuttings 2024-25","AUPC","Von",414,0,1183.58333333333,0.00670269888724739,"Dunnett (vs 0 h), mvt-adjusted",0.00670269888724739
+"Field cuttings 2024-25","AUPC","Von",529,0,2916.08333333334,4.59632332194815e-14,"Dunnett (vs 0 h), mvt-adjusted",4.59632332194815e-14
+"Field cuttings 2024-25","AUPC","Von",668,0,3004.16666666667,0,"Dunnett (vs 0 h), mvt-adjusted",0
+"Field cuttings 2024-25","FINAL","A-2491T",66,0,16.703286659515,0.993363612257953,"Fisher exact, Holm-adjusted",0.496503496503497
+"Field cuttings 2024-25","FINAL","A-2491T",191,0,18.8433528230112,0.992482644026402,"Fisher exact, Holm-adjusted",0.000815480612529736
+"Field cuttings 2024-25","FINAL","A-2491T",295,0,18.8433528230112,0.992490038328718,"Fisher exact, Holm-adjusted",0.000815480612529736
+"Field cuttings 2024-25","FINAL","A-2491T",414,0,19.3133564522569,0.9922849919311,"Fisher exact, Holm-adjusted",6.09642786001637e-05
+"Field cuttings 2024-25","FINAL","A-2491T",529,0,20.3574805556409,0.991861450971843,"Fisher exact, Holm-adjusted",2.96610663583627e-09
+"Field cuttings 2024-25","FINAL","A-2491T",668,0,21.9343952763695,0.991208910815324,"Fisher exact, Holm-adjusted",1.18679755306246e-14
+"Field cuttings 2024-25","FINAL","Natchez",66,0,17.1386046512318,0.993153883130518,"Fisher exact, Holm-adjusted",0.244755244755245
+"Field cuttings 2024-25","FINAL","Natchez",191,0,18.1502055629103,0.992741829817893,"Fisher exact, Holm-adjusted",0.0474414078339145
+"Field cuttings 2024-25","FINAL","Natchez",295,0,19.0845148002871,0.992349856437914,"Fisher exact, Holm-adjusted",0.000152752936088359
+"Field cuttings 2024-25","FINAL","Natchez",414,0,19.9884850477732,0.991981264699429,"Fisher exact, Holm-adjusted",9.47882852807174e-08
+"Field cuttings 2024-25","FINAL","Natchez",529,0,20.4920113690576,0.991764897255046,"Fisher exact, Holm-adjusted",9.4062855688974e-10
+"Field cuttings 2024-25","FINAL","Natchez",668,0,20.4920113690576,0.991771299655049,"Fisher exact, Holm-adjusted",9.4062855688974e-10
+"Field cuttings 2024-25","FINAL","Navaho",66,0,16.7032866304077,0.999935351151972,"Fisher exact, Holm-adjusted",1
+"Field cuttings 2024-25","FINAL","Navaho",191,0,15.9811519129745,0.999940950427642,"Fisher exact, Holm-adjusted",1
+"Field cuttings 2024-25","FINAL","Navaho",295,0,17.9270620620298,0.999925300939207,"Fisher exact, Holm-adjusted",0.111890885423408
+"Field cuttings 2024-25","FINAL","Navaho",414,0,-0.146372020476932,0.999999999999532,"Fisher exact, Holm-adjusted",1
+"Field cuttings 2024-25","FINAL","Navaho",529,0,19.8729722110851,0.999907779218878,"Fisher exact, Holm-adjusted",3.74089495368876e-07
+"Field cuttings 2024-25","FINAL","Navaho",668,0,21.6159415161437,0.999890552821461,"Fisher exact, Holm-adjusted",5.09783494383641e-14
+"Field cuttings 2024-25","FINAL","Ouachita",66,0,2.09494572821579,0.00480854759686355,"Dunnett (vs 0 h), mvt-adjusted",0.00480854759686355
+"Field cuttings 2024-25","FINAL","Ouachita",191,0,1.05082162483172,0.354182968197841,"Dunnett (vs 0 h), mvt-adjusted",0.354182968197841
+"Field cuttings 2024-25","FINAL","Ouachita",295,0,1.30125731843394,0.163421451314479,"Dunnett (vs 0 h), mvt-adjusted",0.163421451314479
+"Field cuttings 2024-25","FINAL","Ouachita",414,0,-2.48689957516035e-14,1,"Dunnett (vs 0 h), mvt-adjusted",1
+"Field cuttings 2024-25","FINAL","Ouachita",529,0,4.26969744969995,4.20215366614407e-07,"Dunnett (vs 0 h), mvt-adjusted",4.20215366614407e-07
+"Field cuttings 2024-25","FINAL","Ouachita",668,0,4.26969744969997,6.21505813036549e-07,"Dunnett (vs 0 h), mvt-adjusted",6.21505813036549e-07
+"Field cuttings 2024-25","FINAL","Ponca",66,0,1.54274653793546,0.383935609618852,"Dunnett (vs 0 h), mvt-adjusted",0.383935609618852
+"Field cuttings 2024-25","FINAL","Ponca",191,0,2.54631527791667,0.0548652034188676,"Dunnett (vs 0 h), mvt-adjusted",0.0548652034188676
+"Field cuttings 2024-25","FINAL","Ponca",295,0,2.54631527791667,0.0550501563876619,"Dunnett (vs 0 h), mvt-adjusted",0.0550501563876619
+"Field cuttings 2024-25","FINAL","Ponca",414,0,-0.188052231502912,0.999949842928756,"Dunnett (vs 0 h), mvt-adjusted",0.999949842928756
+"Field cuttings 2024-25","FINAL","Ponca",529,0,2.26868354131837,0.10276834734856,"Dunnett (vs 0 h), mvt-adjusted",0.10276834734856
+"Field cuttings 2024-25","FINAL","Ponca",668,0,3.03082359336529,0.0155734225616259,"Dunnett (vs 0 h), mvt-adjusted",0.0155734225616259
+"Field cuttings 2024-25","FINAL","Von",66,0,15.9811519018678,0.99994083553852,"Fisher exact, Holm-adjusted",1
+"Field cuttings 2024-25","FINAL","Von",191,0,-0.146372031575979,0.999999999999467,"Fisher exact, Holm-adjusted",1
+"Field cuttings 2024-25","FINAL","Von",295,0,18.2837369948619,0.999922125160458,"Fisher exact, Holm-adjusted",0.0188627900436288
+"Field cuttings 2024-25","FINAL","Von",414,0,19.0845148396142,0.999915004898288,"Fisher exact, Holm-adjusted",0.000203670581451145
+"Field cuttings 2024-25","FINAL","Von",529,0,21.9343952361556,0.999887211420398,"Fisher exact, Holm-adjusted",1.18679755306246e-14
+"Field cuttings 2024-25","FINAL","Von",668,0,21.9343952361556,0.999887096114073,"Fisher exact, Holm-adjusted",1.18679755306246e-14
+"Field cuttings 2025-26","AUPC","A-2491T",216,0,412.416666666666,0.0313524235241065,"Dunnett (vs 0 h), mvt-adjusted",0.0313524235241065
+"Field cuttings 2025-26","AUPC","A-2491T",276,0,1149.16666666667,5.5661665375295e-05,"Dunnett (vs 0 h), mvt-adjusted",5.5661665375295e-05
+"Field cuttings 2025-26","AUPC","A-2491T",379,0,1426.25,2.45077774740921e-08,"Dunnett (vs 0 h), mvt-adjusted",2.45077774740921e-08
+"Field cuttings 2025-26","AUPC","A-2491T",579,0,2044,2.41262565481293e-12,"Dunnett (vs 0 h), mvt-adjusted",2.41262565481293e-12
+"Field cuttings 2025-26","AUPC","A-2491T",646,0,2049.25,5.76210977916158e-05,"Dunnett (vs 0 h), mvt-adjusted",5.76210977916158e-05
+"Field cuttings 2025-26","AUPC","A-2491T",705,0,3019.33333333333,2.22044604925031e-16,"Dunnett (vs 0 h), mvt-adjusted",2.22044604925031e-16
+"Field cuttings 2025-26","AUPC","Natchez",216,0,270.083333333333,0.294432863414053,"Dunnett (vs 0 h), mvt-adjusted",0.294432863414053
+"Field cuttings 2025-26","AUPC","Natchez",276,0,319.666666666667,0.604588823807193,"Dunnett (vs 0 h), mvt-adjusted",0.604588823807193
+"Field cuttings 2025-26","AUPC","Natchez",379,0,569.916666666667,0.0195833815500206,"Dunnett (vs 0 h), mvt-adjusted",0.0195833815500206
+"Field cuttings 2025-26","AUPC","Natchez",579,0,2094.75,3.33866267965277e-12,"Dunnett (vs 0 h), mvt-adjusted",3.33866267965277e-12
+"Field cuttings 2025-26","AUPC","Natchez",646,0,1585.5,0.00171178958243667,"Dunnett (vs 0 h), mvt-adjusted",0.00171178958243667
+"Field cuttings 2025-26","AUPC","Natchez",705,0,2933,6.77236045021345e-15,"Dunnett (vs 0 h), mvt-adjusted",6.77236045021345e-15
+"Field cuttings 2025-26","AUPC","Navaho",216,0,119.000000000001,0.943497562832549,"Dunnett (vs 0 h), mvt-adjusted",0.943497562832549
+"Field cuttings 2025-26","AUPC","Navaho",276,0,602.583333333334,0.0534023677400217,"Dunnett (vs 0 h), mvt-adjusted",0.0534023677400217
+"Field cuttings 2025-26","AUPC","Navaho",379,0,96.2499999999995,0.994688527428577,"Dunnett (vs 0 h), mvt-adjusted",0.994688527428577
+"Field cuttings 2025-26","AUPC","Navaho",579,0,1360.91666666667,6.7855999219546e-07,"Dunnett (vs 0 h), mvt-adjusted",6.7855999219546e-07
+"Field cuttings 2025-26","AUPC","Navaho",646,0,893.083333333334,0.151128803048675,"Dunnett (vs 0 h), mvt-adjusted",0.151128803048675
+"Field cuttings 2025-26","AUPC","Navaho",705,0,2905.58333333333,1.99840144432528e-15,"Dunnett (vs 0 h), mvt-adjusted",1.99840144432528e-15
+"Field cuttings 2025-26","AUPC","Ouachita",216,0,601.999999999999,0.000774795428885255,"Dunnett (vs 0 h), mvt-adjusted",0.000774795428885255
+"Field cuttings 2025-26","AUPC","Ouachita",276,0,467.25,0.205887057306742,"Dunnett (vs 0 h), mvt-adjusted",0.205887057306742
+"Field cuttings 2025-26","AUPC","Ouachita",379,0,623.583333333334,0.00906116968861304,"Dunnett (vs 0 h), mvt-adjusted",0.00906116968861304
+"Field cuttings 2025-26","AUPC","Ouachita",579,0,2897.41666666667,0,"Dunnett (vs 0 h), mvt-adjusted",0
+"Field cuttings 2025-26","AUPC","Ouachita",646,0,2051,5.68338829447512e-05,"Dunnett (vs 0 h), mvt-adjusted",5.68338829447512e-05
+"Field cuttings 2025-26","AUPC","Ouachita",705,0,3400.83333333333,0,"Dunnett (vs 0 h), mvt-adjusted",0
+"Field cuttings 2025-26","AUPC","Ponca",216,0,281.166666666667,0.254749745687354,"Dunnett (vs 0 h), mvt-adjusted",0.254749745687354
+"Field cuttings 2025-26","AUPC","Ponca",276,0,576.916666666669,0.0702030293510285,"Dunnett (vs 0 h), mvt-adjusted",0.0702030293510285
+"Field cuttings 2025-26","AUPC","Ponca",379,0,837.666666666666,0.000357537782558315,"Dunnett (vs 0 h), mvt-adjusted",0.000357537782558315
+"Field cuttings 2025-26","AUPC","Ponca",579,0,2098.25,1.16813003714356e-10,"Dunnett (vs 0 h), mvt-adjusted",1.16813003714356e-10
+"Field cuttings 2025-26","AUPC","Ponca",646,0,1688.16666666667,0.000830029812013411,"Dunnett (vs 0 h), mvt-adjusted",0.000830029812013411
+"Field cuttings 2025-26","AUPC","Ponca",705,0,3194.33333333333,7.99360577730113e-15,"Dunnett (vs 0 h), mvt-adjusted",7.99360577730113e-15
+"Field cuttings 2025-26","AUPC","Von",216,0,261.916666666667,0.326249018590873,"Dunnett (vs 0 h), mvt-adjusted",0.326249018590873
+"Field cuttings 2025-26","AUPC","Von",276,0,788.083333333334,0.00612441374837691,"Dunnett (vs 0 h), mvt-adjusted",0.00612441374837691
+"Field cuttings 2025-26","AUPC","Von",379,0,194.250000000001,0.854383038569055,"Dunnett (vs 0 h), mvt-adjusted",0.854383038569055
+"Field cuttings 2025-26","AUPC","Von",579,0,2190.41666666667,1.87783122385099e-12,"Dunnett (vs 0 h), mvt-adjusted",1.87783122385099e-12
+"Field cuttings 2025-26","AUPC","Von",646,0,1330.58333333333,0.0102387039119408,"Dunnett (vs 0 h), mvt-adjusted",0.0102387039119408
+"Field cuttings 2025-26","AUPC","Von",705,0,3213.58333333333,0,"Dunnett (vs 0 h), mvt-adjusted",0
+"Field cuttings 2025-26","FINAL","A-2491T",216,0,0.826678573184478,0.585312051356727,"Dunnett (vs 0 h), mvt-adjusted",0.585312051356727
+"Field cuttings 2025-26","FINAL","A-2491T",276,0,2.1906671767901,0.00239902794050184,"Dunnett (vs 0 h), mvt-adjusted",0.00239902794050184
+"Field cuttings 2025-26","FINAL","A-2491T",379,0,2.19066717679006,0.00273391051302874,"Dunnett (vs 0 h), mvt-adjusted",0.00273391051302874
+"Field cuttings 2025-26","FINAL","A-2491T",579,0,2.90042209374969,2.79482828635658e-05,"Dunnett (vs 0 h), mvt-adjusted",2.79482828635658e-05
+"Field cuttings 2025-26","FINAL","A-2491T",646,0,2.90042209374967,2.59839595903033e-05,"Dunnett (vs 0 h), mvt-adjusted",2.59839595903033e-05
+"Field cuttings 2025-26","FINAL","A-2491T",705,0,4.91265488573605,9.43108329432008e-07,"Dunnett (vs 0 h), mvt-adjusted",9.43108329432008e-07
+"Field cuttings 2025-26","FINAL","Natchez",216,0,18.0734340915464,0.992632472129539,"Fisher exact, Holm-adjusted",0.0249335075997843
+"Field cuttings 2025-26","FINAL","Natchez",276,0,18.2614863230494,0.992566658601284,"Fisher exact, Holm-adjusted",0.022666825090713
+"Field cuttings 2025-26","FINAL","Natchez",379,0,19.112327145513,0.992216773241826,"Fisher exact, Holm-adjusted",0.000195532831460738
+"Field cuttings 2025-26","FINAL","Natchez",579,0,20.5038525560504,0.991624750871034,"Fisher exact, Holm-adjusted",3.93596384999707e-10
+"Field cuttings 2025-26","FINAL","Natchez",646,0,20.1348571277236,0.991763893946375,"Fisher exact, Holm-adjusted",1.69549211999874e-08
+"Field cuttings 2025-26","FINAL","Natchez",705,0,22.0807672767789,0.990960785899044,"Fisher exact, Holm-adjusted",2.47830264722873e-16
+"Field cuttings 2025-26","FINAL","Navaho",216,0,1.15745278869095,0.635666376133388,"Dunnett (vs 0 h), mvt-adjusted",0.635666376133388
+"Field cuttings 2025-26","FINAL","Navaho",276,0,2.45673577282124,0.0678930217376135,"Dunnett (vs 0 h), mvt-adjusted",0.0678930217376135
+"Field cuttings 2025-26","FINAL","Navaho",379,0,1.15745278869099,0.635547962005838,"Dunnett (vs 0 h), mvt-adjusted",0.635547962005838
+"Field cuttings 2025-26","FINAL","Navaho",579,0,3.66657369659959,0.00197716628621258,"Dunnett (vs 0 h), mvt-adjusted",0.00197716628621258
+"Field cuttings 2025-26","FINAL","Navaho",646,0,2.98480320302175,0.0177487215568899,"Dunnett (vs 0 h), mvt-adjusted",0.0177487215568899
+"Field cuttings 2025-26","FINAL","Navaho",705,0,5.63478960316919,1.08122744679751e-06,"Dunnett (vs 0 h), mvt-adjusted",1.08122744679751e-06
+"Field cuttings 2025-26","FINAL","Ouachita",216,0,18.7273605571938,0.999914835821326,"Fisher exact, Holm-adjusted",0.000948083549467324
+"Field cuttings 2025-26","FINAL","Ouachita",276,0,18.9897248216613,0.999912427067068,"Fisher exact, Holm-adjusted",0.000488832078651845
+"Field cuttings 2025-26","FINAL","Ouachita",379,0,18.9897248216613,0.999912391140084,"Fisher exact, Holm-adjusted",0.000488832078651845
+"Field cuttings 2025-26","FINAL","Ouachita",579,0,22.0807672750196,0.99988102580454,"Fisher exact, Holm-adjusted",2.06525220602395e-16
+"Field cuttings 2025-26","FINAL","Ouachita",646,0,20.7814842908894,0.999894939446959,"Fisher exact, Holm-adjusted",1.6020574412569e-11
+"Field cuttings 2025-26","FINAL","Ouachita",705,0,39.365744001892,0.999810231942147,"Fisher exact, Holm-adjusted",2.71178755578154e-20
+"Field cuttings 2025-26","FINAL","Ponca",216,0,18.5842597068842,0.992481097102735,"Fisher exact, Holm-adjusted",0.00221219494875709
+"Field cuttings 2025-26","FINAL","Ponca",276,0,19.1123271370848,0.992263210930135,"Fisher exact, Holm-adjusted",0.000130355220973826
+"Field cuttings 2025-26","FINAL","Ponca",379,0,19.2308868718093,0.992204399414494,"Fisher exact, Holm-adjusted",7.62246631118134e-05
+"Field cuttings 2025-26","FINAL","Ponca",579,0,20.5038525476222,0.991663988689839,"Fisher exact, Holm-adjusted",3.93596384999707e-10
+"Field cuttings 2025-26","FINAL","Ponca",646,0,19.9060155468666,0.99191049988544,"Fisher exact, Holm-adjusted",1.8735187925986e-07
+"Field cuttings 2025-26","FINAL","Ponca",705,0,23.2382200570418,0.990524666876754,"Fisher exact, Holm-adjusted",1.00336139563917e-18
+"Field cuttings 2025-26","FINAL","Von",216,0,17.8583227096647,0.992792669793754,"Fisher exact, Holm-adjusted",0.0538885486834048
+"Field cuttings 2025-26","FINAL","Von",276,0,19.1123271432481,0.992266262876637,"Fisher exact, Holm-adjusted",0.000195532831460738
+"Field cuttings 2025-26","FINAL","Von",379,0,18.4301090332204,0.992540423222402,"Fisher exact, Holm-adjusted",0.0101128911943181
+"Field cuttings 2025-26","FINAL","Von",579,0,20.6383834467432,0.991630250573348,"Fisher exact, Holm-adjusted",9.21183028722716e-11
+"Field cuttings 2025-26","FINAL","Von",646,0,19.6828720017158,0.992028211327254,"Fisher exact, Holm-adjusted",1.7522911060187e-06
+"Field cuttings 2025-26","FINAL","Von",705,0,23.2382200632051,0.990518743294018,"Fisher exact, Holm-adjusted",1.00336139563917e-18

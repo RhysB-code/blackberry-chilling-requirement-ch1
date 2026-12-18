@@ -16,16 +16,16 @@ replicates; comparisons involving that cell used Fisher's exact test (Holm).
 | 03 Feb 2025 | 529 | 841 | 951 | 873 | 16 Feb 2026 | 646 | 992 | 741 | 815.5 |
 | 17 Feb 2025 | 668 | 1036 | 1097.5 | 1055 | 02 Mar 2026 | 705 | 1066 | 758 | 847 |
 
-### Table 2 (A). Long-cane, budbreak AUPC (%·d)
+### Table 2 (A). Long-cane, budbreak AUPC
 
 | Genotype | 0 | 168 | 336 | 504 | 672 | 840 |
 |---|---|---|---|---|---|---|
-| A-2491T | 298 a | 353 a | 467 ab | 877 a | 1010 a | 1758 a |
-| ‘Natchez’ | 103 ab | 83 b | 269 bc | 593 ab | 709 abc | 1263 ab |
-| ‘Navaho’ | 240 a | 295 a | 277 bc | 282 b | 436 c | 446 c |
-| ‘Ouachita’ | 345 a | 292 ab | 568 a | 649 ab | 887 ab | 1144 ab |
-| Sweet-Ark® ‘Ponca’ | 107 ab | 118 b | 162 c | 513 ab | 589 bc | 939 b |
-| ‘Von’ | 58 b | 157 b | 170 c | 384 b | 412 c | 774 bc |
+| A-2491T | 298 ab | 353 a | 467 ab | 877 a | 1010 a | 1758 a |
+| ‘Natchez’ | 103 bc | 83 c | 269 c | 593 ab | 709 abc | 1263 ab |
+| ‘Navaho’ | 240 abc | 295 ab | 277 bc | 282 b | 436 c | 446 c |
+| ‘Ouachita’ | 345 a | 292 ab | 568 a | 649 ab | 887 ab | 1144 b |
+| Sweet-Ark® ‘Ponca’ | 107 bc | 118 bc | 162 c | 513 ab | 589 bc | 939 bc |
+| ‘Von’ | 58 c | 157 bc | 170 c | 384 b | 412 c | 774 bc |
 
 ### Table 2 (B). Long-cane, final budbreak (%)
 
@@ -38,16 +38,16 @@ replicates; comparisons involving that cell used Fisher's exact test (Holm).
 | Sweet-Ark® ‘Ponca’ | 7.9 ab | 7.3 b | 8.8 b | 17.0 b | 19.6 b | 24.4 b |
 | ‘Von’ | 5.0 b | 12.6 ab | 13.2 ab | 16.8 b | 20.4 ab | 24.0 b |
 
-### Table 3 (A). 2024-25, budbreak AUPC (%·d)
+### Table 3 (A). 2024-25, budbreak AUPC
 
 | Genotype | 0 | 66 | 191 | 295 | 414 | 529 | 668 |
 |---|---|---|---|---|---|---|---|
 | A-2491T | 0 a | 19 b | 606 a | 871 a | 1338 ab | 2270 ab | 2987 a |
-| ‘Natchez’ | 0 a | 49 b | 399 ab | 564 a | 1882 a | 2414 ab | 2217 a |
-| ‘Navaho’ | 0 a | 58 b | 30 bc | 218 a | 0 b | 1689 b | 2722 a |
-| ‘Ouachita’ | 280 a | 916 a | 403 abc | 634 a | 375 ab | 2763 ab | 3029 a |
-| Sweet-Ark® ‘Ponca’ | 82 a | 69 b | 282 abc | 690 a | 108 b | 732 c | 1133 b |
-| ‘Von’ | 0 a | 69 b | 0 c | 294 a | 1184 a | 2916 a | 3004 a |
+| ‘Natchez’ | 0 a | 49 b | 399 ab | 564 ab | 1882 a | 2414 ab | 2217 a |
+| ‘Navaho’ | 0 a | 58 b | 30 b | 218 b | 0 b | 1689 bc | 2722 a |
+| ‘Ouachita’ | 280 a | 916 a | 403 ab | 634 ab | 375 b | 2763 ab | 3029 a |
+| Sweet-Ark® ‘Ponca’ | 82 a | 69 b | 282 ab | 690 ab | 108 b | 732 c | 1133 b |
+| ‘Von’ | 0 a | 69 b | 0 b | 294 ab | 1184 ab | 2916 a | 3004 a |
 
 ### Table 3 (B). 2024-25, final budbreak (%)
 
@@ -60,16 +60,16 @@ replicates; comparisons involving that cell used Fisher's exact test (Holm).
 | Sweet-Ark® ‘Ponca’ | 3.3 a | 13.9 b | 30.6 a | 30.6 a | 2.8 c | 25.0 c | 41.7 b |
 | ‘Von’ | 0.0 a† | 2.8 b | 0.0 b† | 22.2 a | 38.9 ab | 91.7 a | 91.7 a |
 
-### Table 3 (C). 2025-26, budbreak AUPC (%·d)
+### Table 3 (C). 2025-26, budbreak AUPC
 
 | Genotype | 0 | 216 | 276 | 379 | 579 | 646 | 705 |
 |---|---|---|---|---|---|---|---|
 | A-2491T | 79 a | 491 a | 1228 a | 1505 a | 2123 ab | 2128 a | 3098 a |
-| ‘Natchez’ | 0 b | 270 a | 320 a | 570 ab | 2095 b | 1586 a | 2933 a |
-| ‘Navaho’ | 10 ab | 129 a | 613 a | 106 b | 1371 b | 903 a | 2916 a |
-| ‘Ouachita’ | 0 b | 602 a | 467 a | 624 ab | 2897 a | 2051 a | 3401 a |
-| Sweet-Ark® ‘Ponca’ | 0 b | 281 a | 577 a | 838 a | 2098 ab | 1688 a | 3194 a |
-| ‘Von’ | 0 b | 262 a | 788 a | 194 b | 2190 ab | 1331 a | 3214 a |
+| ‘Natchez’ | 0 a | 270 a | 320 a | 570 b | 2095 ab | 1586 a | 2933 a |
+| ‘Navaho’ | 10 a | 129 a | 613 a | 106 b | 1371 b | 903 a | 2916 a |
+| ‘Ouachita’ | 0 a | 602 a | 467 a | 624 b | 2897 a | 2051 a | 3401 a |
+| Sweet-Ark® ‘Ponca’ | 0 a | 281 a | 577 a | 838 ab | 2098 ab | 1688 a | 3194 a |
+| ‘Von’ | 0 a | 262 a | 788 a | 194 b | 2190 ab | 1331 a | 3214 a |
 
 ### Table 3 (D). 2025-26, final budbreak (%)
 

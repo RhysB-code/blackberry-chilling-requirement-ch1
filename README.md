@@ -97,7 +97,8 @@ The same view for the stem cuttings over 42 days of forcing: (A) 2024-25 and
 Area under the budbreak progress curve (AUPC) at each chilling level, as
 estimated marginal means ±1 SE from the GLS model. Letters are Tukey groups
 within each genotype ('a' = highest). The blue band marks each genotype's
-chilling requirement: the first interval across which AUPC rose significantly.
+chilling requirement: the interval ending at the first chilling level whose AUPC
+was significantly higher than at 0 h (Dunnett comparisons).
 
 * **Script:** `python/fig4_aupc.py` (drawing code in `python/dose.py`)
 * **Input:** `R/03_models.R` → `results/emm_within_genotype.csv`,
@@ -175,18 +176,18 @@ accumulated from the first hour at or below −2.2 °C (0100 HR 3 Dec 2024 and
 
 Each experiment is analysed separately. Budbreak progress is summarized as the area
 under the progress curve (**AUPC**, trapezoidal rule, untransformed) and analysed by
-generalized least squares with genotype × chilling as fixed effects and separate
-residual variances for each chilling level and each genotype (`nlme::gls` with
-`varComb(varIdent(~1|Chill), varIdent(~1|Geno))`). **Final budbreak** is analysed as
+generalized least squares with genotype × chilling as fixed effects and a separate
+residual variance for each chilling level (`nlme::gls` with
+`varIdent(form = ~1|Chill)`). **Final budbreak** is analysed as
 bud counts in a GLM with the same structure: quasi-binomial for the long canes
 (Pearson dispersion 2.06), binomial for the cuttings (1.15, 1.27). Cells where no
 bud, or every bud, broke in all replicates (complete separation; 11 cells) have no
 usable standard error, so comparisons involving them use Fisher's exact test on
 pooled bud counts (Holm-adjusted). Means are estimated marginal means (`emmeans`),
-separated by Tukey-adjusted comparisons with 'a' marking the highest mean. The
-**chilling requirement** of each genotype is the first interval between consecutive
-chilling levels across which AUPC rose significantly (P < 0.05, multivariate-t
-adjustment). The first chilling level at which final budbreak reached 30% is
+separated by Tukey-adjusted comparisons with 'a' marking the group with the highest
+means. The **chilling requirement** of each genotype is the interval ending at the
+first chilling level whose AUPC was significantly higher than at 0 h (Dunnett
+comparisons, P < 0.05). The first chilling level at which final budbreak reached 30% is
 reported alongside as an operational estimate.
 
 ---

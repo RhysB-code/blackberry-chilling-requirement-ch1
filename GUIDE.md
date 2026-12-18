@@ -34,7 +34,7 @@ For every plant or cutting:
 * **Weekly percent budbreak** = proportion × 100 at each score (7, 14, … d).
 * **AUPC** by the trapezoidal rule (Shaner and Finney 1977),
   `AUPC = Σ (Yᵢ + Yᵢ₊₁)/2 × (tᵢ₊₁ − tᵢ)`, from the first score (day 7) to the last
-  (day 42 for cuttings, day 70 for long canes). Units: %·d.
+  (day 42 for cuttings, day 70 for long canes). Reported without a unit.
 * **Final budbreak** = percent at the last score; buds broken =
   `round(proportion × total buds)`, buds not broken = total − broken.
 
@@ -59,11 +59,10 @@ These are the points and bars of Figs. 2 and 3.
 
 Run separately for each experiment.
 
-**AUPC model.** `gls(AUPC ~ Geno * Chill, weights = varComb(varIdent(~1|Chill),
-varIdent(~1|Geno)))`, REML. The residual variance is allowed to differ among
-chilling levels and among genotypes. Each term is tested by likelihood ratio on
-ML refits (`model_statistics.csv`: chill term vs. equal variances; genotype term
-added to the chill term). Estimated marginal means use Satterthwaite df.
+**AUPC model.** `gls(AUPC ~ Geno * Chill, weights = varIdent(form = ~1|Chill))`,
+REML. The residual variance is allowed to differ among chilling levels. The
+variance term is tested against equal variances by likelihood ratio on ML refits
+(`model_statistics.csv`). Estimated marginal means use Satterthwaite df.
 
 **Final-budbreak model.** `glm(cbind(broken, not broken) ~ Geno * Chill)`,
 quasi-binomial for long canes and binomial for cuttings, chosen from the Pearson
@@ -71,26 +70,28 @@ dispersion of the binomial fit (2.06; 1.15; 1.27). The genotype × chilling
 interaction is tested by F test (quasi-binomial) or likelihood ratio (binomial).
 
 **Complete separation.** A cell where no bud, or every bud, broke in all replicates
-has no usable standard error (11 cells, all in the cuttings). Any pairwise or
-consecutive comparison involving such a cell is replaced by **Fisher's exact test**
+has no usable standard error (11 cells, all in the cuttings). Any pairwise comparison, or
+comparison with 0 h, involving such a cell is replaced by **Fisher's exact test**
 on the pooled 2 × 2 bud counts, Holm-adjusted within its family. These cells are
 marked † and drawn without an error bar.
 
 **Mean separation.** Tukey-adjusted pairwise comparisons of estimated marginal means
 (`emmeans::pairs`), turned into compact letters with `multcompView`, then
-**relabelled so 'a' is the highest mean** (function `letters_high_a`). Two families:
+**relabelled so 'a' is the letter group with the highest means, 'b' the next, and
+so on** (function `letters_high_a`, the same ordering as `multcomp::cld`). Two families:
 
 | Family | Used in | File |
 |---|---|---|
 | genotypes compared within each chilling level | Tables 2 and 3 | `emm_within_chill.csv` |
 | chilling levels compared within each genotype | Figs. 4 and 5 | `emm_within_genotype.csv` |
 
-**Chilling requirement.** Within each genotype, consecutive chilling levels are
-compared (`contrast(emm, "consec", adjust = "mvt")`). The requirement is the first
-interval with a **significant rise in AUPC** (P < 0.05) → `chilling_requirement.csv`
-(rows with `used_in_paper = TRUE`). The same rule applied to final budbreak is also
-saved, for reference only. Every comparison and the test used is in
-`consecutive_contrasts.csv`.
+**Chilling requirement.** Within each genotype, every chilling level is compared
+with 0 h by **Dunnett comparisons** (`contrast(emm, "trt.vs.ctrl", ref = 1,
+adjust = "mvt")`). The requirement is the interval ending at the **first chilling
+level whose AUPC was significantly higher than at 0 h** (P < 0.05), starting at the
+level before it → `chilling_requirement.csv` (rows with `used_in_paper = TRUE`).
+The same rule applied to final budbreak is also saved, for reference only. Every
+comparison and the test used is in `dunnett_vs_0h.csv`.
 
 **30% operational estimate.** First chilling level at which observed final budbreak
 (pooled bud counts) reached 30% → `operational_30pct.csv`.
@@ -194,5 +195,5 @@ python python/verify.py
 | genotypes, chilling levels, collection dates | `R/00_setup.R` (and the constants at the top of each figure script) |
 | the variance structure of the AUPC model | `fit_aupc()` in `R/03_models.R` |
 | quasi-binomial vs. binomial | `fit_final()` in `R/03_models.R` |
-| the significance level for the chilling requirement | `first_rise()` in `R/03_models.R` |
+| the significance level for the chilling requirement | `first_above_zero()` in `R/03_models.R` |
 | colours, fonts, line widths | `python/style.py`, `progress.py`, `dose.py` |

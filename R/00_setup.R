@@ -7,7 +7,7 @@
 
 ## ---- packages ----------------------------------------------------------------
 ## nlme          generalized least squares (gls) with unequal residual variances
-## emmeans       estimated marginal means, Tukey comparisons, consecutive contrasts
+## emmeans       estimated marginal means, Tukey comparisons, Dunnett comparisons with 0 h
 ## multcompView  compact letter displays (the a / b / ab groupings)
 ## readxl        reads the hourly temperature workbook
 ## The versions used for the published analysis are listed in README.md.

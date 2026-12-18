@@ -55,11 +55,11 @@ grid <- function(code, resp) {
   out
 }
 parts <- list(
-  list("Table2", "A_AUPC",       "LONGCANE", "AUPC",  "Table 2 (A). Long-cane, budbreak AUPC (%\u00b7d)"),
+  list("Table2", "A_AUPC",       "LONGCANE", "AUPC",  "Table 2 (A). Long-cane, budbreak AUPC"),
   list("Table2", "B_final",      "LONGCANE", "FINAL", "Table 2 (B). Long-cane, final budbreak (%)"),
-  list("Table3", "A_2024-25_AUPC",  "Y1", "AUPC",  "Table 3 (A). 2024-25, budbreak AUPC (%\u00b7d)"),
+  list("Table3", "A_2024-25_AUPC",  "Y1", "AUPC",  "Table 3 (A). 2024-25, budbreak AUPC"),
   list("Table3", "B_2024-25_final", "Y1", "FINAL", "Table 3 (B). 2024-25, final budbreak (%)"),
-  list("Table3", "C_2025-26_AUPC",  "Y2", "AUPC",  "Table 3 (C). 2025-26, budbreak AUPC (%\u00b7d)"),
+  list("Table3", "C_2025-26_AUPC",  "Y2", "AUPC",  "Table 3 (C). 2025-26, budbreak AUPC"),
   list("Table3", "D_2025-26_final", "Y2", "FINAL", "Table 3 (D). 2025-26, final budbreak (%)"))
 for (p in parts) {
   g <- grid(p[[3]], p[[4]])

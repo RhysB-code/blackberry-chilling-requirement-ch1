@@ -6,10 +6,10 @@
 # For each experiment (long-cane, cuttings 2024-25, cuttings 2025-26) separately:
 #
 #  AUPC            generalized least squares, genotype x chilling as fixed effects,
-#                  separate residual variances per chilling level AND per genotype:
-#                    gls(AUPC ~ Geno * Chill,
-#                        weights = varComb(varIdent(~1 | Chill), varIdent(~1 | Geno)))
-#                  Both variance terms are tested by likelihood ratio on ML fits.
+#                  with a separate residual variance for each chilling level:
+#                    gls(AUPC ~ Geno * Chill, weights = varIdent(form = ~1 | Chill))
+#                  The variance term is tested against equal variances by
+#                  likelihood ratio on ML fits.
 #
 #  Final budbreak  bud counts (broken / not broken) in a GLM with the same factorial
 #                  structure: quasi-binomial for the long-cane experiment (Pearson
@@ -22,16 +22,18 @@
 #                  cells are marked with a dagger in the tables and figures.
 #
 #  Mean separation Tukey-adjusted pairwise comparisons of estimated marginal means
-#                  (emmeans). Compact letters are relabelled so that 'a' is always
-#                  the HIGHEST mean in its group.
+#                  (emmeans). Compact letters are relabelled so that 'a' is the
+#                  letter group with the highest means, 'b' the next, and so on.
 #                    - genotypes compared within each chilling level  -> Tables 2, 3
 #                    - chilling levels compared within each genotype  -> Figs. 4, 5
 #
-#  Chilling        within each genotype, consecutive chilling levels are compared
-#  requirement     (emmeans "consec" contrasts, multivariate-t adjustment). The
-#                  requirement is the FIRST interval across which AUPC rose
-#                  significantly (P < 0.05). The paper uses AUPC only; the same rule
-#                  applied to final budbreak is saved for reference.
+#  Chilling        within each genotype, every chilling level is compared with the
+#  requirement     0 h level (Dunnett comparisons: emmeans "trt.vs.ctrl" contrasts,
+#                  multivariate-t adjustment). The requirement is the interval
+#                  ending at the FIRST chilling level whose AUPC was significantly
+#                  higher than at 0 h (P < 0.05), i.e. from the level before it to
+#                  that level. The paper uses AUPC only; the same rule applied to
+#                  final budbreak is saved for reference.
 #
 #  30% estimate    the first chilling level at which final budbreak reached 30%
 #                  (operational estimate for comparison with Carter et al. 2006).
@@ -41,12 +43,12 @@
 #                  was not significant (likelihood ratio P = 0.12).
 #
 # Outputs (results/)
-#   model_statistics.csv        interaction tests, dispersion, variance-term tests
+#   model_statistics.csv        interaction tests, dispersion, variance-term test
 #   emm_within_genotype.csv     EMMs, SEs and letters by chilling level within
 #                               genotype (Figs. 4 and 5)
 #   emm_within_chill.csv        EMMs, SEs and letters by genotype within chilling
 #                               level (Tables 2 and 3)
-#   consecutive_contrasts.csv   every consecutive comparison and the test used
+#   dunnett_vs_0h.csv           every comparison with 0 h and the test used
 #   chilling_requirement.csv    first significant interval per genotype
 #   operational_30pct.csv       first chilling level reaching 30% final budbreak
 #   table4_main_effects.csv     additive-model means and letters (Table 4)
@@ -55,7 +57,7 @@
 ## ---- model fitting -------------------------------------------------------------
 fit_aupc <- function(d, method = "REML") {
   gls(AUPC ~ Geno * Chill, data = d, method = method,
-      weights = varComb(varIdent(form = ~ 1 | Chill), varIdent(form = ~ 1 | Geno)))
+      weights = varIdent(form = ~ 1 | Chill))
 }
 fit_final <- function(d, code, formula = cbind(succ, fail) ~ Geno * Chill) {
   if (code == "LONGCANE") glm(formula, family = quasibinomial, data = d)
@@ -104,9 +106,13 @@ letters_high_a <- function(p, means) {
                       function(z) paste(key[z], collapse = "-"), character(1))
   pp[is.na(pp)] <- 1
   lt <- multcompLetters(pp)$Letters[key]
-  ord <- key[names(sort(means, decreasing = TRUE))]
-  old <- unique(unlist(strsplit(paste(lt[ord], collapse = ""), "")))
-  map <- setNames(letters[seq_along(old)], old)
+  names(lt) <- lv
+  ## Rename the letter groups by their average mean: the group with the highest
+  ## average becomes 'a', the next 'b', and so on (as multcomp::cld does). Only
+  ## the names change; which means share a letter is decided by the P values.
+  old <- unique(unlist(strsplit(lt, "")))
+  avg <- vapply(old, function(L) mean(means[grepl(L, lt, fixed = TRUE)]), numeric(1))
+  map <- setNames(letters[seq_along(old)], old[order(avg, decreasing = TRUE)])
   out <- vapply(lt, function(x) paste(sort(map[strsplit(x, "")[[1]]]), collapse = ""),
                 character(1))
   setNames(out, lv)
@@ -153,11 +159,12 @@ family_letters <- function(m, d, resp, within, ag, use_fisher) {
              emm = r$est * scale, se = r$SE * scale, letter = r$letter)
 }
 
-## ---- chilling requirement: first significant consecutive rise -------------------
-consecutive <- function(m, d, resp, ag, use_fisher) {
+## ---- chilling requirement: first level significantly above 0 h -------------------
+## Dunnett comparisons of every chilling level with 0 h, within each genotype.
+dunnett_vs_zero <- function(m, d, resp, ag, use_fisher) {
   em <- emm_of(m, d, ~ Chill | Geno, resp)
-  ct <- as.data.frame(contrast(em, "consec", adjust = "mvt"))
-  ct$test <- "consecutive contrast, mvt-adjusted"
+  ct <- as.data.frame(contrast(em, "trt.vs.ctrl", ref = 1, adjust = "mvt"))
+  ct$test <- "Dunnett (vs 0 h), mvt-adjusted"
   ct$p_used <- ct$p.value
   if (use_fisher) {
     for (g in GENO) {
@@ -168,32 +175,37 @@ consecutive <- function(m, d, resp, ag, use_fisher) {
       if (any(sep_pair)) {
         fp <- vapply(lv[sep_pair], function(z)
           fisher_p(ag, g, as.numeric(z[1]), g, as.numeric(z[2])), numeric(1))
-        ## Holm over ALL consecutive comparisons of this genotype
+        ## Holm over ALL comparisons with 0 h for this genotype
         ct$p_used[i[sep_pair]] <- p.adjust(fp, method = "holm", n = length(i))
-        ct$test[i[sep_pair]] <- "Fisher exact on pooled bud counts, Holm-adjusted"
+        ct$test[i[sep_pair]] <- "Fisher exact, Holm-adjusted"
       }
     }
   }
   lv <- split_contrast(ct$contrast)
   data.frame(genotype = as.character(ct$Geno),
-             from_h = vapply(lv, function(z) as.numeric(z[2]), numeric(1)),
-             to_h   = vapply(lv, function(z) as.numeric(z[1]), numeric(1)),
-             estimate = ct$estimate, p_value_contrast = ct$p.value,
+             level_h = as.numeric(vapply(lv, `[`, "", 1)),
+             vs_h = as.numeric(vapply(lv, `[`, "", 2)),
+             estimate = ct$estimate, p_value_model = ct$p.value,
              test = ct$test, p_used = ct$p_used)
 }
-first_rise <- function(cc) {
+
+## Requirement interval: from the chilling level before the first significant one
+## up to that level.
+first_above_zero <- function(dn, levels) {
   do.call(rbind, lapply(GENO, function(g) {
-    s <- cc[cc$genotype == g, ]
+    s <- dn[dn$genotype == g, ]
+    s <- s[order(s$level_h), ]
     h <- which(s$p_used < 0.05 & s$estimate > 0)[1]
+    up <- if (is.na(h)) NA else s$level_h[h]
     data.frame(genotype = g,
-               cr_lower_h = if (is.na(h)) NA else s$from_h[h],
-               cr_upper_h = if (is.na(h)) NA else s$to_h[h],
+               cr_lower_h = if (is.na(h)) NA else levels[match(up, levels) - 1],
+               cr_upper_h = up,
                p = if (is.na(h)) NA else s$p_used[h])
   }))
 }
 
 ## ---- run everything ----------------------------------------------------------------
-stats <- list(); within_g <- list(); within_c <- list(); consec <- list()
+stats <- list(); within_g <- list(); within_c <- list(); dunnett <- list()
 cr <- list(); op30 <- list()
 
 for (code in names(DS)) {
@@ -201,14 +213,11 @@ for (code in names(DS)) {
   ag <- cell_counts(d)
   message("  ", unname(EXP[code]), ": fitting models")
 
-  ## AUPC: heterogeneous-variance GLS, and the two variance-term tests (ML fits)
+  ## AUPC: GLS with a variance per chilling level, tested against equal variances
   m_aupc <- fit_aupc(d)
   m_eq   <- gls(AUPC ~ Geno * Chill, data = d, method = "ML")
-  m_ch   <- gls(AUPC ~ Geno * Chill, data = d, method = "ML",
-                weights = varIdent(form = ~ 1 | Chill))
-  m_both <- fit_aupc(d, method = "ML")
-  lr_chill <- anova(m_eq, m_ch)$`p-value`[2]       # chill term vs equal variance
-  lr_geno  <- anova(m_ch, m_both)$`p-value`[2]     # genotype term added to chill term
+  m_ch   <- fit_aupc(d, method = "ML")
+  lr_chill <- anova(m_eq, m_ch)$`p-value`[2]       # chill variance term vs equal
 
   ## Final budbreak
   m_fin <- fit_final(d, code)
@@ -220,10 +229,9 @@ for (code in names(DS)) {
 
   stats[[code]] <- data.frame(
     experiment = unname(EXP[code]),
-    aupc_model = "GLS, varComb(varIdent ~1|Chill, varIdent ~1|Geno), REML",
+    aupc_model = "GLS, varIdent(~1|Chill), REML",
     aupc_GxC_p = anova(m_aupc)["Geno:Chill", "p-value"],
     aupc_lrt_chill_variance_p = lr_chill,
-    aupc_lrt_genotype_variance_p = lr_geno,
     final_model = if (code == "LONGCANE") "quasi-binomial GLM" else
                   "binomial GLM; Fisher exact for separated cells",
     pearson_dispersion = disp,
@@ -245,10 +253,11 @@ for (code in names(DS)) {
     within_g[[paste(code, resp)]] <- cbind(experiment = unname(EXP[code]), response = resp, wg)
     within_c[[paste(code, resp)]] <- cbind(experiment = unname(EXP[code]), response = resp, wc)
 
-    cc <- consecutive(m, d, resp, ag, use_f(resp))
-    consec[[paste(code, resp)]] <- cbind(experiment = unname(EXP[code]), response = resp, cc)
+    dn <- dunnett_vs_zero(m, d, resp, ag, use_f(resp))
+    dunnett[[paste(code, resp)]] <- cbind(experiment = unname(EXP[code]), response = resp, dn)
     cr[[paste(code, resp)]] <- cbind(experiment = unname(EXP[code]), response = resp,
-                                     used_in_paper = resp == "AUPC", first_rise(cc))
+                                     used_in_paper = resp == "AUPC",
+                                     first_above_zero(dn, CHILL[[code]]))
   }
 
   ## 30% operational estimate from observed (pooled) final budbreak
@@ -265,7 +274,7 @@ bind <- function(x) { r <- do.call(rbind, x); rownames(r) <- NULL; r }
 write_out(bind(stats),    "model_statistics.csv")
 write_out(bind(within_g), "emm_within_genotype.csv")
 write_out(bind(within_c), "emm_within_chill.csv")
-write_out(bind(consec),   "consecutive_contrasts.csv")
+write_out(bind(dunnett),  "dunnett_vs_0h.csv")
 write_out(bind(cr),       "chilling_requirement.csv")
 write_out(bind(op30),     "operational_30pct.csv")
 
