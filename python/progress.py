@@ -1,5 +1,5 @@
 """
-progress.py -- drawing helpers shared by Fig. 2 (long canes) and Fig. 3 (cuttings):
+progress.py -- drawing helpers shared by Fig. 2 (long canes) and Fig. 5 (cuttings):
 weekly budbreak progress curves, one line per chilling level, and the one-row
 'Chill (h):' legend beneath them.
 """

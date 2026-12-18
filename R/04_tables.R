@@ -4,8 +4,7 @@
 #
 #   Table 1  collection dates and chill under four models (both seasons)
 #   Table 2  long-cane: (A) AUPC, (B) final budbreak; genotypes x chilling levels
-#   Table 3  cuttings: (A) 2024-25 AUPC, (B) 2024-25 final, (C) 2025-26 AUPC,
-#            (D) 2025-26 final
+#   Table 3  cuttings: (A) 2024-25 AUPC, (B) 2024-25 final, (C) 2025-26 AUPC
 #   Table 4  2025-26 cuttings, final budbreak main effects (additive model)
 #
 # Cell format: mean followed by its letter. AUPC is rounded to a whole number,
@@ -31,7 +30,7 @@ num <- function(x) format(x, trim = TRUE, drop0trailing = TRUE)   # 17.5 stays 1
 t1 <- do.call(cbind, lapply(c("Y1", "Y2"), function(s) {
   x <- cc[cc$season == s, ]
   y <- data.frame(fmt_date(as.Date(x$date)), num(x$MW), num(x$YC), num(x$MR), num(x$WK))
-  names(y) <- paste(c("Collection date", "MW (h)", "YC (h)", "MR (units)", "WK (h)"),
+  names(y) <- paste(c("Collection date", "MW (h)", "YC (h)", "MR (units)", "WK (units)"),
                     if (s == "Y1") "2024-25" else "2025-26")
   y
 }))
@@ -59,8 +58,9 @@ parts <- list(
   list("Table2", "B_final",      "LONGCANE", "FINAL", "Table 2 (B). Long-cane, final budbreak (%)"),
   list("Table3", "A_2024-25_AUPC",  "Y1", "AUPC",  "Table 3 (A). 2024-25, budbreak AUPC"),
   list("Table3", "B_2024-25_final", "Y1", "FINAL", "Table 3 (B). 2024-25, final budbreak (%)"),
-  list("Table3", "C_2025-26_AUPC",  "Y2", "AUPC",  "Table 3 (C). 2025-26, budbreak AUPC"),
-  list("Table3", "D_2025-26_final", "Y2", "FINAL", "Table 3 (D). 2025-26, final budbreak (%)"))
+  list("Table3", "C_2025-26_AUPC",  "Y2", "AUPC",  "Table 3 (C). 2025-26, budbreak AUPC"))
+## 2025-26 final budbreak is not tabulated by chilling level: its genotype x
+## chilling interaction was not significant, so its main effects are Table 4.
 for (p in parts) {
   g <- grid(p[[3]], p[[4]])
   write_out(g, paste0(p[[1]], "_", p[[2]], ".csv"), PATH$tables)

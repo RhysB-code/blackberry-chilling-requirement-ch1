@@ -12,13 +12,13 @@ from PIL import Image
 
 import fig1_temperature_chill
 import fig2_longcane_progress
-import fig3_cutting_progress
-import fig4_aupc
-import fig5_final_budbreak
+import fig3_aupc
+import fig4_final_budbreak
+import fig5_cutting_progress
 
 if __name__ == "__main__":
-    for fig in (fig1_temperature_chill, fig2_longcane_progress, fig3_cutting_progress,
-                fig4_aupc, fig5_final_budbreak):
+    for fig in (fig1_temperature_chill, fig2_longcane_progress, fig3_aupc,
+                fig4_final_budbreak, fig5_cutting_progress):
         fig.main()
 
     # README previews: each figure scaled to 1600 px wide

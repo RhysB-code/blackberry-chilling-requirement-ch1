@@ -40,7 +40,7 @@ For every plant or cutting:
 
 Also writes `results/weekly_means.csv` - the mean and standard error
 (SD/√n) of percent budbreak at each score, for each genotype × chilling level.
-These are the points and bars of Figs. 2 and 3.
+These are the points and bars of Figs. 2 and 5.
 
 ### `R/02_chill.R` - chill accumulation
 
@@ -83,7 +83,7 @@ so on** (function `letters_high_a`, the same ordering as `multcomp::cld`). Two f
 | Family | Used in | File |
 |---|---|---|
 | genotypes compared within each chilling level | Tables 2 and 3 | `emm_within_chill.csv` |
-| chilling levels compared within each genotype | Figs. 4 and 5 | `emm_within_genotype.csv` |
+| chilling levels compared within each genotype | Figs. 3 and 4 | `emm_within_genotype.csv` |
 
 **Chilling requirement.** Within each genotype, every chilling level is compared
 with 0 h by **Dunnett comparisons** (`contrast(emm, "trt.vs.ctrl", ref = 1,
@@ -110,7 +110,7 @@ paper prints 375), adds † to separated cells, and writes `tables/`.
 
 ```bash
 python python/make_figures.py          # all five
-python python/fig4_aupc.py             # or one at a time
+python python/fig3_aupc.py             # or one at a time
 ```
 
 Shared settings live in `python/style.py`: Inter, text #222222, grey axis lines
@@ -143,36 +143,39 @@ with ticks at the collection dates.
 9 × 5 in, 2 × 3 genotypes. One line per chilling duration (black, orange, sky blue,
 bluish green, blue, vermillion for 0 → 840 h), points = means of six plants, bars =
 ±1 SE (`weekly_means.csv`). The vertical axis stops at 50% (the largest mean is
-41.5%). Drawing code shared with Fig. 3 is in `progress.py`.
+41.5%). Drawing code shared with Fig. 5 is in `progress.py`.
 
-### Fig. 3 - cutting weekly budbreak (`fig3_cutting_progress.py`)
+### Figs. 3 and 4 - response to chilling (`fig3_aupc.py`, `fig4_final_budbreak.py`, `dose.py`)
 
-![Fig3_cuttings_weekly_budbreak](figures/Fig3_cuttings_weekly_budbreak.png)
+![Fig3_AUPC_by_chill](figures/Fig3_AUPC_by_chill.png)
 
-7.5 × 8.4 in. (A) 2024–25 above (B) 2025–26, each 2 × 3 genotypes with its own
-legend; seven chilling levels (reddish purple added for the highest).
+![Fig4_final_budbreak_by_chill](figures/Fig4_final_budbreak_by_chill.png)
 
-### Figs. 4 and 5 - response to chilling (`fig4_aupc.py`, `fig5_final_budbreak.py`, `dose.py`)
-
-![Fig4_AUPC_by_chill](figures/Fig4_AUPC_by_chill.png)
-
-![Fig5_final_budbreak_by_chill](figures/Fig5_final_budbreak_by_chill.png)
-
-11 × 6.5 in. Rows: (A) long canes, (B) cuttings 2024–25, (C) cuttings 2025–26;
-columns: genotypes.
+11 in wide; columns: genotypes. Fig. 3 (6.5 in tall) has three rows: (A) long
+canes, (B) cuttings 2024–25, (C) cuttings 2025–26. Fig. 4 (4.44 in tall) has rows
+A and B only: the genotype × chilling interaction for 2025–26 final budbreak was
+not significant, so those main effects are given in Table 4 instead
+(`n_rows=2` in `draw_dose_figure`).
 
 * Points and bars: estimated marginal means ± 1 SE from `emm_within_genotype.csv`
-  (AUPC for Fig. 4, final budbreak for Fig. 5). Chilling levels are **equally
+  (AUPC for Fig. 3, final budbreak for Fig. 4). Chilling levels are **equally
   spaced** on the horizontal axis.
 * Letters: Tukey comparisons of chilling levels within the genotype, 'a' highest,
   placed 3.1 pt above the top of the error bar, with a white halo. Where a label
   would overlap the one to its left it is lifted clear of it (`separate_labels`).
-* † (Fig. 5): no bud, or every bud, broke in all replicates; no error bar.
-* Shading (Fig. 4 only): the chilling-requirement interval from
+* † (Fig. 4): no bud, or every bud, broke in all replicates; no error bar.
+* Shading (Fig. 3 only): the chilling-requirement interval from
   `chilling_requirement.csv`, blue at 19% opacity. Final budbreak was not used to
-  estimate the requirement, so Fig. 5 has no shading.
-* The vertical scale is common to all genotypes within a row; the published limits
-  are set at the top of `fig4_aupc.py` and `fig5_final_budbreak.py`.
+  estimate the requirement, so Fig. 4 has no shading.
+* The vertical scale is common to all genotypes within a row; the limits are set
+  at the top of `fig3_aupc.py` and `fig4_final_budbreak.py`.
+
+### Fig. 5 - cutting weekly budbreak (`fig5_cutting_progress.py`)
+
+![Fig5_cuttings_weekly_budbreak](figures/Fig5_cuttings_weekly_budbreak.png)
+
+7.5 × 8.4 in. (A) 2024–25 above (B) 2025–26, each 2 × 3 genotypes with its own
+legend; seven chilling levels (reddish purple added for the highest).
 
 ## Step 3 - check against the published chapter
 

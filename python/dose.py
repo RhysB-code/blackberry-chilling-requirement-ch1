@@ -1,17 +1,20 @@
 """
-dose.py -- the three-row chilling-response figure shared by Fig. 4 (AUPC) and
-Fig. 5 (final budbreak).
+dose.py -- the chilling-response figure shared by Fig. 3 (AUPC) and Fig. 4
+(final budbreak).
 
-Rows    (A) long canes, (B) cuttings 2024-25, (C) cuttings 2025-26
+Rows    (A) long canes, (B) cuttings 2024-25, (C) cuttings 2025-26 (Fig. 3);
+        Fig. 4 draws only rows A and B, because the genotype x chilling
+        interaction for 2025-26 final budbreak was not significant
 Columns the six genotypes
 Each panel: estimated marginal means +- one SE against chilling level, with the
 chilling levels EQUALLY SPACED on the horizontal axis (they are not equal
 intervals of chill). Letters above each point compare chilling levels within
 that genotype (Tukey, P < 0.05, 'a' = highest; from R/03_models.R). A shaded
-band marks the chilling-requirement interval (Fig. 4 only).
+band marks the chilling-requirement interval (Fig. 3 only).
 
-All positions are given in pixels of the published 6600 x 3900 px image
-(11 x 6.5 in at 600 dpi) and converted to figure fractions.
+All positions are given in pixels of the 6600 x 3900 px three-row image
+(11 x 6.5 in at 600 dpi) and converted to figure fractions. The two-row version
+is the same layout with the bottom row (1236 px) removed.
 """
 import pandas as pd
 from matplotlib import patheffects
@@ -37,8 +40,11 @@ ROW_TOPBOT = [(291, 979), (1527, 2215), (2763, 3452)]
 HEADER_BASELINE = [82, 1318, 2554]            # "(A) ..." row headers
 
 
-def frac_rect(left, top, width, bottom):
-    return [left / PX_W, 1 - bottom / PX_H, width / PX_W, (bottom - top) / PX_H]
+ROW_STEP = 1236                               # pixels from one row to the next
+
+
+def frac_rect(left, top, width, bottom, px_h=PX_H):
+    return [left / PX_W, 1 - bottom / px_h, width / PX_W, (bottom - top) / px_h]
 
 
 def separate_labels(fig, texts, gap_px=75):
@@ -63,29 +69,31 @@ def separate_labels(fig, texts, gap_px=75):
         placed.append(bb)
 
 
-def draw_dose_figure(response, ylabel, ylims, yticks, shade, name):
-    """Draw Fig. 4 or Fig. 5.
+def draw_dose_figure(response, ylabel, ylims, yticks, shade, name, n_rows=3):
+    """Draw Fig. 3 or Fig. 4.
 
     response  "AUPC" or "FINAL" (column 'response' in emm_within_genotype.csv)
     ylims     y-axis limits for each row; the vertical scale is common to all
               genotypes within a row (rows B and C also share one scale)
     yticks    tick values for each row
     shade     True to shade the chilling-requirement interval (AUPC only)
+    n_rows    3 for all experiments, 2 to leave out the 2025-26 cuttings
     """
+    px_h = PX_H - ROW_STEP * (3 - n_rows)    # figure height in pixels
     emm = pd.read_csv(RESULTS / "emm_within_genotype.csv")
     cr = pd.read_csv(RESULTS / "chilling_requirement.csv")
 
-    fig = plt.figure(figsize=(W, H))
+    fig = plt.figure(figsize=(W, px_h / 600))
     halo = [patheffects.withStroke(linewidth=3, foreground="white")]
 
-    for r, code in enumerate(ROW_EXP):
-        fig.text(417 / PX_W - 0.0012, 1 - HEADER_BASELINE[r] / PX_H, ROW_HEADER[r],
+    for r, code in enumerate(ROW_EXP[:n_rows]):
+        fig.text(417 / PX_W - 0.0012, 1 - HEADER_BASELINE[r] / px_h, ROW_HEADER[r],
                  fontsize=11.5, fontweight="bold", va="baseline")
         levels = CHILL[code]
         x = list(range(len(levels)))                # equally spaced positions
         top, bot = ROW_TOPBOT[r]
         for c, g in enumerate(GENO):
-            ax = fig.add_axes(frac_rect(COL_LEFT[c], top, PANEL_W, bot))
+            ax = fig.add_axes(frac_rect(COL_LEFT[c], top, PANEL_W, bot, px_h))
             e = emm[(emm.experiment == EXPERIMENTS[code]) & (emm.response == response)
                     & (emm.genotype == g)].set_index("chill_h").loc[levels]
 
@@ -125,6 +133,6 @@ def draw_dose_figure(response, ylabel, ylims, yticks, shade, name):
             else:
                 ax.tick_params(labelleft=False)
 
-    fig.text(3498 / PX_W, 1 - 3880 / PX_H, "Accumulated chill (h)", fontsize=11,
+    fig.text(3498 / PX_W, 1 - (px_h - 20) / px_h, "Accumulated chill (h)", fontsize=11,
              ha="center", va="baseline")
     save(fig, name)

@@ -1,5 +1,5 @@
 """
-Fig. 4 -- Budbreak area under the progress curve (AUPC) of six blackberry
+Fig. 3 -- Budbreak area under the progress curve (AUPC) of six blackberry
 genotypes in (A) the long-cane experiment, (B) the 2024-25 and (C) the 2025-26
 field-cutting experiments, by chilling.
 
@@ -18,7 +18,7 @@ YLIMS = [(-122.6, 2554.5), (-252, 4710), (-252, 4710)]
 YTICKS = [range(0, 2001, 500), range(0, 4001, 1000), range(0, 4001, 1000)]
 
 def main():
-    draw_dose_figure("AUPC", "AUPC", YLIMS, YTICKS, shade=True, name="Fig4_AUPC_by_chill")
+    draw_dose_figure("AUPC", "AUPC", YLIMS, YTICKS, shade=True, name="Fig3_AUPC_by_chill")
 
 
 if __name__ == "__main__":

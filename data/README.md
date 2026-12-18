@@ -67,8 +67,8 @@ Hourly air temperature at the UADA Fruit Research Station, Clarksville, AR
 | B, C | 2024-25 | temperature (°F, °C) |
 | F | 2024-25 | Modified Weinberger: cumulative hours from 0 to 7.2 °C, from the first hour ≤ −2.2 °C (0100 HR 3 Dec 2024) |
 | G | 2024-25 | Yazzetti and Clark: cumulative hours < 7 °C from the same start |
-| H | 2024-25 | Modified Richardson: cumulative Utah chill units |
-| I | 2024-25 | Warmund and Krumme: cumulative weighted hours, 0-9.1 °C, from the same start |
+| H | 2024-25 | Modified Richardson: cumulative Utah chill units (Richardson et al. 1974 weights: ≤1.4 °C 0; 1.5-2.4 °C 0.5; 2.5-9.1 °C 1; 9.2-12.4 °C 0.5; 12.5-15.9 °C 0; 16-18 °C −0.5; >18 °C −1), from the day after maximum negative accumulation (20 Nov 2024; 22 Nov 2025) |
+| I | 2024-25 | Warmund and Krumme: cumulative weighted units from the same start as Modified Weinberger (0-9.1 °C 1; 9.2-12.4 °C 0.5; 12.5-15.9 °C 0; 16-18 °C −0.5; >18 °C −1; below 0 °C 0) |
 | K, L, M | 2025-26 | date-time, °F, °C |
 | U, R, S, T | 2025-26 | Modified Weinberger (from 0500 HR 30 Nov 2025), Yazzetti and Clark, Modified Richardson, Warmund and Krumme |
 

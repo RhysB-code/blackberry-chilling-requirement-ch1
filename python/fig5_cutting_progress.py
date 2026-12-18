@@ -1,5 +1,5 @@
 """
-Fig. 3 -- Weekly budbreak of six blackberry genotypes during 42 d of forcing in
+Fig. 5 -- Weekly budbreak of six blackberry genotypes during 42 d of forcing in
 the field-cutting experiments of (A) 2024-25 and (B) 2025-26, by chill
 accumulated at collection.
 
@@ -62,7 +62,7 @@ def main():
                 ax.tick_params(labelbottom=False)
         chill_legend(fig, CHILL[code], CHILL_COLOURS, y=1 - LEGEND_Y[code] / PX_H,
                      fontsize=10, handlelength=1.975, handletextpad=0.8, columnspacing=1.09)
-    save(fig, "Fig3_cuttings_weekly_budbreak")
+    save(fig, "Fig5_cuttings_weekly_budbreak")
 
 
 if __name__ == "__main__":

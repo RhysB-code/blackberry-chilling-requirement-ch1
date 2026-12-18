@@ -6,7 +6,7 @@ replicates; comparisons involving that cell used Fisher's exact test (Holm).
 
 ### Table 1. Collection dates and chill accumulated by each date
 
-| Collection date 2024-25 | MW (h) 2024-25 | YC (h) 2024-25 | MR (units) 2024-25 | WK (h) 2024-25 | Collection date 2025-26 | MW (h) 2025-26 | YC (h) 2025-26 | MR (units) 2025-26 | WK (h) 2025-26 |
+| Collection date 2024-25 | MW (h) 2024-25 | YC (h) 2024-25 | MR (units) 2024-25 | WK (units) 2024-25 | Collection date 2025-26 | MW (h) 2025-26 | YC (h) 2025-26 | MR (units) 2025-26 | WK (units) 2025-26 |
 |---|---|---|---|---|---|---|---|---|---|
 | 25 Nov 2024 | 0 | 0 | 55 | 0 | 24 Nov 2025 | 0 | 0 | 17.5 | 0 |
 | 09 Dec 2024 | 66 | 86 | 275.5 | 111 | 15 Dec 2025 | 216 | 296 | 276 | 250.5 |
@@ -70,17 +70,6 @@ replicates; comparisons involving that cell used Fisher's exact test (Holm).
 | ‘Ouachita’ | 0 a | 602 a | 467 a | 624 b | 2897 a | 2051 a | 3401 a |
 | Sweet-Ark® ‘Ponca’ | 0 a | 281 a | 577 a | 838 ab | 2098 ab | 1688 a | 3194 a |
 | ‘Von’ | 0 a | 262 a | 788 a | 194 b | 2190 ab | 1331 a | 3214 a |
-
-### Table 3 (D). 2025-26, final budbreak (%)
-
-| Genotype | 0 | 216 | 276 | 379 | 579 | 646 | 705 |
-|---|---|---|---|---|---|---|---|
-| A-2491T | 11.1 a | 22.2 a | 52.8 a | 52.8 a | 69.4 ab | 69.4 ab | 94.4 a |
-| ‘Natchez’ | 0.0 a† | 16.7 a | 19.4 b | 36.1 ab | 69.4 ab | 61.1 ab | 91.7 a |
-| ‘Navaho’ | 2.8 a | 8.3 a | 25.0 ab | 8.3 b | 52.8 b | 36.1 b | 88.9 a |
-| ‘Ouachita’ | 0.0 a† | 27.8 a | 33.3 ab | 33.3 ab | 91.7 a | 75.0 a | 100.0 a† |
-| Sweet-Ark® ‘Ponca’ | 0.0 a† | 25.0 a | 36.1 ab | 38.9 ab | 69.4 ab | 55.6 ab | 97.2 a |
-| ‘Von’ | 0.0 a† | 13.9 a | 36.1 ab | 22.2 ab | 72.2 ab | 50.0 ab | 97.2 a |
 
 ### Table 4. 2025-26 cuttings, main effects on final budbreak (additive model)
 

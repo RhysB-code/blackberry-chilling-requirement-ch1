@@ -34,7 +34,7 @@ MODELS = [
     ("MW", "Modified Weinberger (h)",     OI["blue"],       "-",              3.0),
     ("YC", "Yazzetti and Clark (h)",      OI["vermillion"], (0, (4.0, 2.2)),  2.4),
     ("MR", "Modified Richardson (units)", OI["bluegreen"],  (0, (0.9, 1.6)),  2.6),
-    ("WK", "Warmund and Krumme (h)",      OI["orange"],     (0, (4.0, 1.6, 1.0, 1.6)), 2.4),
+    ("WK", "Warmund and Krumme (units)",      OI["orange"],     (0, (4.0, 1.6, 1.0, 1.6)), 2.4),
 ]
 WINDOW = "#ebebeb"       # 0-7.2 C chilling window
 RANGE = "#c8c8c8"        # daily minimum-maximum band (drawn at 85% opacity)
@@ -119,8 +119,8 @@ def main():
     handles += [Patch(color=WINDOW, lw=0), Patch(color=RANGE, alpha=0.85, lw=0)]
     labels += ["Effective chilling window (0\u20137.2 \u00b0C)", "Daily minimum\u2013maximum range"]
     fig.legend(handles, labels, loc="lower center", bbox_to_anchor=(0.5, 0.0),
-               ncol=3, fontsize=9.2, handlelength=2.44, handletextpad=0.5,
-               columnspacing=0.79, labelspacing=0.54, frameon=False)
+               ncol=3, fontsize=9.2, handlelength=2.2, handletextpad=0.45,
+               columnspacing=0.55, labelspacing=0.54, frameon=False)
     save(fig, "Fig1_temperature_and_chill")
 
 

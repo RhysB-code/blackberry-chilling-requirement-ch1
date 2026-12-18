@@ -78,21 +78,9 @@ duration (0 to 840 h in coolers). Points are means of six plants; bars are ±1 S
 * **Input:** `data/raw/longcane_raw.csv` → `R/01_data.R` → `results/weekly_means.csv`
 * **Output:** [`figures/Fig2_longcane_weekly_budbreak.png`](figures/Fig2_longcane_weekly_budbreak.png)
 
-### Fig. 3 - Weekly budbreak of the field cuttings
+### Fig. 3 - AUPC response to chilling, with the chilling requirement
 
-![Fig. 3: weekly budbreak of field cuttings in both winters](docs/img/Fig3_cuttings_weekly_budbreak_preview.png)
-
-The same view for the stem cuttings over 42 days of forcing: (A) 2024-25 and
-(B) 2025-26, one line per collection date (field chill in hours).
-
-* **Script:** `python/fig3_cutting_progress.py`
-* **Input:** `data/raw/cuttings_2024-25_raw.csv`, `cuttings_2025-26_raw.csv` →
-  `R/01_data.R` → `results/weekly_means.csv`
-* **Output:** [`figures/Fig3_cuttings_weekly_budbreak.png`](figures/Fig3_cuttings_weekly_budbreak.png)
-
-### Fig. 4 - AUPC response to chilling, with the chilling requirement
-
-![Fig. 4: AUPC by chilling level with Tukey letters and shaded chilling requirement](docs/img/Fig4_AUPC_by_chill_preview.png)
+![Fig. 3: AUPC by chilling level with Tukey letters and shaded chilling requirement](docs/img/Fig3_AUPC_by_chill_preview.png)
 
 Area under the budbreak progress curve (AUPC) at each chilling level, as
 estimated marginal means ±1 SE from the GLS model. Letters are Tukey groups
@@ -100,23 +88,37 @@ within each genotype ('a' = highest). The blue band marks each genotype's
 chilling requirement: the interval ending at the first chilling level whose AUPC
 was significantly higher than at 0 h (Dunnett comparisons).
 
-* **Script:** `python/fig4_aupc.py` (drawing code in `python/dose.py`)
+* **Script:** `python/fig3_aupc.py` (drawing code in `python/dose.py`)
 * **Input:** `R/03_models.R` → `results/emm_within_genotype.csv`,
   `results/chilling_requirement.csv`
-* **Output:** [`figures/Fig4_AUPC_by_chill.png`](figures/Fig4_AUPC_by_chill.png)
+* **Output:** [`figures/Fig3_AUPC_by_chill.png`](figures/Fig3_AUPC_by_chill.png)
 
-### Fig. 5 - Final budbreak response to chilling
+### Fig. 4 - Final budbreak response to chilling
 
-![Fig. 5: final budbreak by chilling level with Tukey letters](docs/img/Fig5_final_budbreak_by_chill_preview.png)
+![Fig. 4: final budbreak by chilling level with Tukey letters](docs/img/Fig4_final_budbreak_by_chill_preview.png)
 
-Final budbreak (%) at each chilling level from the binomial (cuttings) and
-quasi-binomial (long canes) models, with Tukey letters. † marks cells where no
-bud, or every bud, broke in all replicates; these have no error bar and are
-compared by Fisher's exact test.
+Final budbreak (%) at each chilling level from the quasi-binomial (long canes)
+and binomial (2024-25 cuttings) models, with Tukey letters. † marks cells where
+no bud, or every bud, broke in all replicates; these have no error bar and are
+compared by Fisher's exact test. The 2025-26 cuttings are not shown because the
+genotype × chilling interaction for final budbreak was not significant that
+season; their main effects are in Table 4.
 
-* **Script:** `python/fig5_final_budbreak.py` (drawing code in `python/dose.py`)
+* **Script:** `python/fig4_final_budbreak.py` (drawing code in `python/dose.py`)
 * **Input:** `R/03_models.R` → `results/emm_within_genotype.csv`
-* **Output:** [`figures/Fig5_final_budbreak_by_chill.png`](figures/Fig5_final_budbreak_by_chill.png)
+* **Output:** [`figures/Fig4_final_budbreak_by_chill.png`](figures/Fig4_final_budbreak_by_chill.png)
+
+### Fig. 5 - Weekly budbreak of the field cuttings
+
+![Fig. 5: weekly budbreak of field cuttings in both winters](docs/img/Fig5_cuttings_weekly_budbreak_preview.png)
+
+The same view as Fig. 2 for the stem cuttings over 42 days of forcing:
+(A) 2024-25 and (B) 2025-26, one line per collection date (field chill in hours).
+
+* **Script:** `python/fig5_cutting_progress.py`
+* **Input:** `data/raw/cuttings_2024-25_raw.csv`, `cuttings_2025-26_raw.csv` →
+  `R/01_data.R` → `results/weekly_means.csv`
+* **Output:** [`figures/Fig5_cuttings_weekly_budbreak.png`](figures/Fig5_cuttings_weekly_budbreak.png)
 
 ### Tables 1-4
 
@@ -205,13 +207,13 @@ R/
   04_tables.R                  Tables 1-4 as printed
 python/
   style.py                     shared figure style (Inter, colours, sizes)
-  progress.py                  progress-curve panel and legend (Figs. 2, 3)
-  dose.py                      chilling-response panels (Figs. 4, 5)
+  progress.py                  progress-curve panel and legend (Figs. 2, 5)
+  dose.py                      chilling-response panels (Figs. 3, 4)
   fig1_temperature_chill.py    Fig. 1
   fig2_longcane_progress.py    Fig. 2
-  fig3_cutting_progress.py     Fig. 3
-  fig4_aupc.py                 Fig. 4
-  fig5_final_budbreak.py       Fig. 5
+  fig3_aupc.py                 Fig. 3
+  fig4_final_budbreak.py       Fig. 4
+  fig5_cutting_progress.py     Fig. 5
   make_figures.py              all five figures
   verify.py                    compares tables and figures with the published chapter
 data/raw/                      the four input files (see data/README.md)
