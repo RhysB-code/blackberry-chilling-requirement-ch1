@@ -47,21 +47,22 @@ def frac_rect(left, top, width, bottom, px_h=PX_H):
     return [left / PX_W, 1 - bottom / px_h, width / PX_W, (bottom - top) / px_h]
 
 
-def separate_labels(fig, texts, gap_px=75):
+def separate_labels(fig, texts, gap_px=20, pad_px=4):
     """Lift a letter label that would overlap the label to its left.
 
     Labels are checked left to right; when one overlaps a label already placed,
-    it is raised so that its bottom sits gap_px pixels (at 600 dpi) above that
-    label's top. In the published figures this moves two labels: 'Ouachita' at
-    414 h in the 2024-25 AUPC panel and Sweet-Ark 'Ponca' at 529 h.
+    it is raised only as far as needed, so that its bottom sits gap_px pixels
+    (at 600 dpi) above that label's top. Boxes are widened by pad_px on each
+    side so that labels that merely touch are also separated.
     """
     renderer = fig.canvas.get_renderer()
     scale = fig.dpi / 600.0                     # gap is specified at 600 dpi
     placed = []
     for t in texts:
-        bb = t.get_window_extent(renderer)
+        bb = t.get_window_extent(renderer).expanded(1, 1)
         for other in placed:
-            if bb.overlaps(other):
+            wide = bb.from_extents(bb.x0 - pad_px * scale, bb.y0, bb.x1 + pad_px * scale, bb.y1)
+            if wide.overlaps(other):
                 lift = other.y1 + gap_px * scale - bb.y0
                 x0, y0 = t.xyann
                 t.xyann = (x0, y0 + lift * 72.0 / fig.dpi)    # pixels -> points
@@ -115,7 +116,7 @@ def draw_dose_figure(response, ylabel, ylims, yticks, shade, name, n_rows=3):
             # letters (with a dagger for separated cells) above each mean + SE
             lab = [l + ("\u2020" if s else "") for l, s in zip(e.letter, e.separated)]
             texts = [ax.annotate(t, (xi, yi), xytext=(0, 3.1), textcoords="offset points",
-                                 ha="center", va="bottom", fontsize=9.5, zorder=5,
+                                 ha="center", va="bottom", fontsize=8.5, zorder=5,
                                  path_effects=halo, annotation_clip=False)
                      for xi, yi, t in zip(x, e.emm.values + se, lab)]
 
